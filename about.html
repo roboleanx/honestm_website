@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Honest Machines — vision AI agents, built in Charlotte</title>
+<meta name="description" content="Why we believe intelligence belongs on the factory floor, not in a dashboard — and the team building it.">
+<link rel="canonical" href="https://honestmachines.ai/about.html">
+<meta name="theme-color" content="#09090a">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Honest Machines">
+<meta property="og:title" content="About Honest Machines — vision AI agents, built in Charlotte">
+<meta property="og:description" content="Why we believe intelligence belongs on the factory floor, not in a dashboard — and the team building it.">
+<meta property="og:url" content="https://honestmachines.ai/about.html">
+<meta property="og:image" content="https://honestmachines.ai/assets/og-honest-machines.png">
+<meta name="twitter:card" content="summary_large_image">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/nocturne-0ac039f3-543c-4351-9503-0f3348271f86/styles.css">
+<script src="_ds/nocturne-0ac039f3-543c-4351-9503-0f3348271f86/_ds_bundle.js"></script>
+<script src="./image-slot.js"></script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="honest-machines.css">
+<style>
+  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 125%; letter-spacing: -0.03em; }
+  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; filter: invert(1); }
+  .hm-h { font-size: 29.5px; font-weight: 800; }
+  .hm-m { font-size: 24px; font-weight: 300; }
+@media (max-width: 900px) {
+  [data-r~="stack"] { grid-template-columns: 1fr !important; }
+  [data-r~="two"] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
+  section, header > nav, footer > div { padding-left: 20px !important; padding-right: 20px !important; }
+  [data-r~="brand"] { margin-right: auto !important; }
+  [data-r~="burger"] { display: flex !important; }
+  [data-r~="navpanel"][data-open="false"] { display: none !important; }
+  [data-r~="navpanel"] { position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important; flex-direction: column !important; align-items: stretch !important; gap: 0 !important; padding: 8px 20px 20px !important; background: color-mix(in srgb, var(--color-bg) 96%, transparent) !important; backdrop-filter: blur(14px); border-bottom: 1px solid var(--color-divider) !important; }
+  [data-r~="navlink"] { font-size: 16.5px !important; opacity: 1 !important; padding: 15px 2px !important; border-top: 1px solid var(--color-divider) !important; }
+  [data-r~="panelcta"] { display: inline-flex !important; justify-content: center; margin-top: 18px !important; padding: 13px 20px !important; font-size: 14.5px !important; }
+  .hm-word { width: 90px; }
+  header > nav { position: relative !important; gap: 13px !important; row-gap: 12px !important; padding-top: 12px !important; padding-bottom: 12px !important; }
+}
+@media (max-width: 620px) {
+  [data-r~="two"] { grid-template-columns: 1fr !important; }
+}
+</style>
+</helmet>
+
+<div style="background: var(--color-bg); color: var(--color-text); font-family: var(--font-body); min-height: 100vh; position: relative;">
+
+  <div style="position: fixed; inset: 0; pointer-events: none; z-index: 0; background: radial-gradient(900px 520px at 50% -18%, rgba(247,215,168,0.10), transparent 70%);"></div>
+
+
+  <header style="position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 78%, transparent); border-bottom: 1px solid var(--color-divider);">
+    <nav style="max-width: 1220px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; row-gap: 8px; gap: 22px; padding: 8px 32px;">
+      <a href="index.html" data-r="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--color-text); margin-right: auto;">
+        <img class="hm-mark" src="assets/honest-machines-fluid-h.svg" alt="" width="41" height="37">
+        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">Honest</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">Machines</text></svg>
+      </a>
+      <button type="button" data-r="burger" onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 1px solid var(--color-divider); border-radius: 10px; cursor: pointer;">
+        <span style="display: grid; gap: 5px; width: 20px;">
+          <span style="{{ burgerTop }}"></span>
+          <span style="{{ burgerMid }}"></span>
+          <span style="{{ burgerBot }}"></span>
+        </span>
+      </button>
+      <div data-r="navpanel" data-open="{{ menuOpen }}" onClick="{{ closeMenu }}" style="{{ panelStyle }}">
+        <a href="index.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Home</a>
+        <a href="/#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
+        <a href="about.html" data-r="navlink" style="color: var(--color-accent); text-decoration: none; font-size: 13.5px; white-space: nowrap;">About</a>
+        <a href="roi-calculator.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">ROI Calculator</a>
+        <a href="contact.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
+        <a data-r="panelcta" href="contact.html" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
+      </div>
+    </nav>
+  </header>
+
+  <section data-r="stack" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 88px 32px 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center;">
+    <div style="animation: revealUp 0.7s cubic-bezier(0.2,0.7,0.2,1) both;">
+      <div class="eyebrow" style="margin-bottom: 20px;">About us</div>
+      <h1 style="font-size: clamp(42px, 4.8vw, 68px); line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 22px;">Vision AI agents.<br><span style="color: var(--color-accent-800);">Built for industry.</span></h1>
+      <p style="font-size: 18px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 74%, transparent); margin: 0 0 18px;">We started with a simple belief: the next leap in manufacturing will not come from more dashboards. It will come from agents that understand the work.</p>
+      <p style="font-size: 16px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 62%, transparent); margin: 0;">Honest Machines is our vision AI platform. Its agents watch the floor for quality, safety and operations, and run the workflow that follows.</p>
+    </div>
+    <div style="position: relative; border-radius: var(--radius-lg); border: 1px solid var(--color-divider); padding: 8px; box-shadow: var(--shadow-md); animation: revealUp 0.9s 0.1s cubic-bezier(0.2,0.7,0.2,1) both;">
+      <img src="assets/charlotte-skyline.jpg" alt="Charlotte, North Carolina skyline at dusk" style="display: block; width: 100%; height: auto; border-radius: var(--radius-sm);">
+      <div style="display: flex; align-items: center; gap: 10px; padding: 12px 6px 4px; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: color-mix(in srgb, var(--color-text) 48%, transparent);">
+        <span style="width: 6px; height: 6px; border-radius: 50%; background: var(--color-accent-500);"></span>
+        Charlotte, North Carolina
+      </div>
+    </div>
+  </section>
+
+  <section style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 96px 32px 0;">
+    <div class="eyebrow" style="margin-bottom: 18px;">What we believe</div>
+    <h2 style="font-size: clamp(28px, 3vw, 42px); line-height: 1.1; letter-spacing: -0.025em; max-width: 26ch; margin: 0 0 44px;">Intelligence belongs on the floor, not in a dashboard.</h2>
+    <div data-r="two" style="display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px;">
+      <sc-for list="{{ beliefs }}" as="b" hint-placeholder-count="3">
+        <div style="padding: 28px 26px 32px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 45%, var(--color-bg))); box-shadow: var(--shadow-sm); transition: transform 0.35s cubic-bezier(0.2,0.7,0.2,1), box-shadow 0.35s;" style-hover="transform: translateY(-6px); box-shadow: var(--shadow-md);">
+          <div style="font-family: var(--font-heading); font-size: 15px; letter-spacing: 0.02em; color: var(--color-accent-800); width: fit-content; margin-bottom: 30px;">{{ b.num }}</div>
+          <h3 style="font-size: 21px; letter-spacing: -0.018em; margin: 0 0 10px;">{{ b.title }}</h3>
+          <p style="font-size: 14.5px; line-height: 1.6; color: color-mix(in srgb, var(--color-text) 66%, transparent); margin: 0;">{{ b.body }}</p>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="position: relative; z-index: 1; margin: 104px 0 0; padding: 88px 32px; background: radial-gradient(760px 300px at 50% 118%, rgba(247,215,168,0.30), transparent 70%), var(--color-bg); border-top: 1px solid var(--color-divider);">
+    <div style="max-width: 1156px; margin: 0 auto;">
+      <div style="font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-200); margin-bottom: 20px;">Mission</div>
+      <h2 style="font-size: clamp(32px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.03em; max-width: 28ch; margin: 0;">Bring practical vision AI to every industrial floor.</h2>
+    </div>
+  </section>
+
+  <section data-r="stack" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 96px 32px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start;">
+    <div>
+      <div class="eyebrow" style="margin-bottom: 18px;">Where we are</div>
+      <h2 style="font-size: clamp(26px, 2.7vw, 38px); line-height: 1.12; letter-spacing: -0.024em; margin: 0 0 18px; max-width: 22ch;">Live with customers today.</h2>
+      <p style="font-size: 16px; line-height: 1.65; color: color-mix(in srgb, var(--color-text) 66%, transparent); max-width: 44ch; margin: 0 0 24px;">Honest Machines agents are live with customers for quality, safety and operations. Every deployment gets real engineering attention: on your floor, with your parts, against your standards.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        <span class="tag tag-outline">NVIDIA Inception</span>
+        <span class="tag tag-neutral">Charlotte, NC</span>
+        <span class="tag tag-neutral">On-prem or cloud</span>
+      </div>
+    </div>
+    <div style="display: grid; gap: 2px;">
+      <sc-for list="{{ facts }}" as="f" hint-placeholder-count="4">
+        <div style="display: flex; align-items: baseline; gap: 20px; padding: 22px 16px; border-top: 1px solid var(--color-divider); transition: background 0.3s, padding-left 0.3s;" style-hover="background: color-mix(in srgb, var(--color-text) 4%, transparent); padding-left: 24px;">
+          <span style="font-family: var(--font-heading); font-size: 15px; min-width: 92px; color: var(--color-accent-300);">{{ f.label }}</span>
+          <span style="font-size: 15px; line-height: 1.5; color: color-mix(in srgb, var(--color-text) 78%, transparent);">{{ f.value }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 104px 32px 96px; text-align: center;">
+    <h2 style="font-size: clamp(30px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -0.028em; margin: 0 0 26px;">Build the <span style="color: var(--color-accent-800);">intelligent factory</span> with us.</h2>
+    <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+      <a href="contact.html#demo" class="btn btn-ink" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Request private demo</a>
+      <a href="roi-calculator.html" class="btn btn-secondary" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px;">Estimate your ROI</a>
+    </div>
+  </section>
+
+  <footer style="position: relative; z-index: 1; border-top: 1px solid var(--color-divider);">
+    <div style="max-width: 1220px; margin: 0 auto; padding: 40px 32px 0; display: flex; align-items: center; gap: 30px; flex-wrap: wrap;">
+      <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: color-mix(in srgb, var(--color-text) 45%, transparent);">Programs &amp; partners</span>
+      <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+        <img src="assets/nvidia-inception.png" alt="NVIDIA Inception Program" style="height: 72px; width: auto; background: #f4f1ec; border-radius: var(--radius-md); padding: 12px 16px;">
+        <img src="assets/google-for-startups.png" alt="Google for Startups" style="height: 72px; width: auto; background: #f4f1ec; border-radius: var(--radius-md); padding: 16px 20px;">
+      </div>
+    </div>
+    <div style="max-width: 1220px; margin: 0 auto; padding: 44px 32px; display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; font-size: 13px; color: color-mix(in srgb, var(--color-text) 58%, transparent);">
+      <div>
+        <div class="lockup" style="color: var(--color-text); margin-bottom: 12px;"><span class="lockup-name" style="font-size: 17px;">Honest Machines Inc.</span></div>
+        <div>3540 Toringdon Way, Suite 200<br>Charlotte, NC 28277 · USA</div>
+      </div>
+      <div>
+        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px;">Contact</div>
+        <a href="mailto:info@honestmachines.ai">info@honestmachines.ai</a>
+      </div>
+      <div style="align-self: flex-end;">© 2026 Honest Machines Inc. All rights reserved.</div>
+    </div>
+  </footer>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { menu: false };
+  menuBar(rot, y) {
+    return ["display:block", "height:2px", "border-radius:2px", "background:var(--color-text)",
+      "transition:transform 0.28s cubic-bezier(0.2,0.7,0.2,1), opacity 0.2s",
+      "transform:translateY(" + y + "px) rotate(" + rot + "deg)"].join(";");
+  }
+
+  renderVals() {
+    return {
+      menuOpen: !!this.state.menu,
+      toggleMenu: () => this.setState({ menu: !this.state.menu }),
+      closeMenu: () => { if (this.state.menu) this.setState({ menu: false }); },
+      burgerTop: this.menuBar(this.state.menu ? 45 : 0, this.state.menu ? 7 : 0),
+      burgerMid: this.menuBar(0, 0) + ";opacity:" + (this.state.menu ? 0 : 1),
+      burgerBot: this.menuBar(this.state.menu ? -45 : 0, this.state.menu ? -7 : 0),
+      panelStyle: ["display:flex", "align-items:center", "gap:22px", "z-index:39"].join(";"),
+      beliefs: [
+        { num: "01", title: "Machines should understand the work", body: "Not just record it. Perception without workflow context produces alerts nobody acts on." },
+        { num: "02", title: "Plain English beats configuration", body: "If you can describe a check to a supervisor, you should be able to give it to an agent, with no rule engine to maintain." },
+        { num: "03", title: "Proof before deployment", body: "Every engagement starts with a real workflow validated on real parts, not a slideware business case." }
+      ],
+      facts: [
+        { label: "Founded", value: "Charlotte, North Carolina" },
+        { label: "Partner", value: "NVIDIA Inception program member" },
+        { label: "Deployed", value: "Honest Machines agents live with customers for quality, safety, and operations" },
+        { label: "Model", value: "Proprietary vision-language model, built for edge inference" }
+      ]
+    };
+  }
+}
+
+</script>
+</body>
+</html>

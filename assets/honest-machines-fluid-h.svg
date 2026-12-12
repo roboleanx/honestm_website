@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="460" viewBox="508 298 520 460" fill="none">
+  <title>Honest Machines — fluid H</title>
+  <desc>Editable monochrome ribbon mark. Hand-built cubic Bézier paths and grayscale gradients, with transparent background.</desc>
+  <defs>
+    <linearGradient id="left-pillar" x1="560" y1="330" x2="695" y2="710" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#414141"/><stop offset=".43" stop-color="#080808"/><stop offset=".68" stop-color="#090909"/><stop offset="1" stop-color="#363636"/>
+    </linearGradient>
+    <linearGradient id="right-pillar" x1="1025" y1="310" x2="853" y2="745" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#727272"/><stop offset=".32" stop-color="#151515"/><stop offset=".66" stop-color="#050505"/><stop offset="1" stop-color="#383838"/>
+    </linearGradient>
+    <linearGradient id="rear-ribbon" x1="727" y1="463" x2="695" y2="614" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7b7b7b"/><stop offset=".18" stop-color="#464646"/><stop offset=".48" stop-color="#202020"/><stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <linearGradient id="descending-ribbon" x1="805" y1="522" x2="824" y2="643" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#626262"/><stop offset=".30" stop-color="#222222"/><stop offset=".70" stop-color="#323232"/><stop offset="1" stop-color="#141414"/>
+    </linearGradient>
+    <linearGradient id="front-ribbon" x1="623" y1="626" x2="922" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#444444"/><stop offset=".19" stop-color="#6b6b6b"/><stop offset=".43" stop-color="#b6b6b6"/><stop offset=".57" stop-color="#bdbdbd"/><stop offset=".78" stop-color="#747474"/><stop offset="1" stop-color="#3c3c3c"/>
+    </linearGradient>
+    <linearGradient id="fold-shade" x1="565" y1="529" x2="657" y2="628" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141414" stop-opacity=".75"/><stop offset="1" stop-color="#141414" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="edge-light" x1="540" y1="470" x2="988" y2="530" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".07"/><stop offset=".4" stop-color="#fff" stop-opacity=".32"/><stop offset=".73" stop-color="#fff" stop-opacity=".4"/><stop offset="1" stop-color="#fff" stop-opacity=".09"/>
+    </linearGradient>
+  </defs>
+  <g id="uprights">
+    <path id="left-upright" fill="url(#left-pillar)" d="M508.5 742V458C508.5 428 521 406 547 387L680 302C689 296 698.5 300 698.5 312V606C698.5 635 686 656 662 672L529 754C518 761 508.5 756 508.5 742Z"/>
+    <path id="right-upright" fill="url(#right-pillar)" d="M834.5 742V458C834.5 428 847 406 873 387L1007 302C1017 296 1027.5 301 1027.5 313V606C1027.5 635 1014 656 990 672L856 754C845 761 834.5 756 834.5 742Z"/>
+  </g>
+  <g id="interwoven-ribbons">
+    <path id="rear-flow" fill="url(#rear-ribbon)" d="M508.5 514C529 472 569 449 611 457C670 464 718 505 768 521C851 546 933 613 1022 635C1026 624 1027.5 615 1027.5 606V574C951 618 873 589 800 570C689 538 578 591 508.5 698Z"/>
+    <path id="descending-flow" fill="url(#descending-ribbon)" d="M508.5 611C534 535 602 489 673 501C746 508 799 544 868 537C939 530 1000 505 1027.5 452V578C967 619 887 592 823 575C709 539 584 580 508.5 726Z"/>
+    <path id="ascending-flow" fill="url(#front-ribbon)" d="M508.5 611C537 534 603 489 674 501C719 507 749 522 789 522C890 522 1000 442 1027.5 350V452C1005 507 941 536 863 537C803 538 791 526 750 535C637 558 543 637 508.5 726Z"/>
+    <path id="ascending-fold-shadow" fill="url(#fold-shade)" d="M508.5 611C537 534 603 489 674 501C719 507 749 522 789 522C890 522 1000 442 1027.5 350V452C1005 507 941 536 863 537C803 538 791 526 750 535C637 558 543 637 508.5 726Z"/>
+    <path id="rear-edge" stroke="url(#edge-light)" stroke-width="1" d="M510 511C531 472 570 450 611 457C670 464 718 505 768 521"/>
+    <path id="flow-edge" stroke="url(#edge-light)" stroke-width="1" d="M510 607C540 533 604 489 674 501C719 507 749 522 789 522C890 522 1000 442 1027 352"/>
+  </g>
+</svg>
