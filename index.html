@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -49,7 +49,7 @@
   .deploy-point strong { font-family: var(--font-heading); font-weight: 600; font-size: 17px; letter-spacing: -0.015em; }
   .deploy-point span:last-child { font-size: 14.5px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 62%, transparent); }
   @media (max-width: 900px) { .deploy-card { padding: 22px 18px; gap: 32px; } }
-  .impact { position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 0 32px 40px; text-align: center; }
+  .impact { position: relative; z-index: 1; max-width: 1220px; margin: -100px auto 0; padding: 0 32px 40px; text-align: center; }
   .impact ul { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 940px; }
   .impact li { display: grid; gap: 6px; justify-items: center; padding: 8px 20px; }
   .impact li + li { border-left: 1px solid var(--color-divider); }
@@ -66,6 +66,28 @@
   .hw-actions { display: flex; flex-wrap: wrap; gap: 8px; }
   .hw-actions .btn { white-space: nowrap; padding: 10px 18px; font: inherit; font-size: 14px; cursor: pointer; }
   @media (max-width: 700px) { .hw-card { grid-template-columns: minmax(0, 1fr); padding: 18px 16px; } .hw-img { max-width: 200px; margin: 0 auto; } }
+  .x1 { scroll-margin-top: 90px; }
+  .x1-more { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows 0.4s cubic-bezier(0.2,0.7,0.2,1), visibility 0s 0.4s; }
+  .x1-more[data-open="true"] { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows 0.4s cubic-bezier(0.2,0.7,0.2,1), visibility 0s; }
+  .x1-clip { overflow: hidden; min-height: 0; }
+  .x1-in { display: grid; gap: 14px; padding-top: 14px; }
+  .x1-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .x1-grid.x1-pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .x1-cell { padding: 22px; border-radius: 14px; border: 1px solid var(--color-divider); }
+  .x1-perk { display: grid; gap: 6px; align-content: start; }
+  .x1-perk svg { width: 22px; height: 22px; margin-bottom: 8px; fill: none; stroke: var(--color-accent-800); stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
+  .x1-perk strong { font-family: var(--font-heading); font-weight: 600; font-size: 16px; letter-spacing: -0.015em; }
+  .x1-perk span { font-size: 14px; line-height: 1.5; color: color-mix(in srgb, var(--color-text) 62%, transparent); }
+  .x1-label { margin: 0 0 14px; font: 600 11px/1.2 var(--font-body); letter-spacing: 0.18em; text-transform: uppercase; color: color-mix(in srgb, var(--color-text) 55%, transparent); }
+  .x1-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; }
+  .x1-chips .tag { font-size: 13.5px; padding: 7px 12px; }
+  .x1-specs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 28px; margin: 0; }
+  .x1-specs dt { margin-bottom: 5px; font-size: 13px; color: color-mix(in srgb, var(--color-text) 58%, transparent); }
+  .x1-specs dd { margin: 0; font-family: var(--font-heading); font-weight: 600; font-size: 15.5px; line-height: 1.35; }
+  @media (max-width: 1000px) { .x1-grid, .x1-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 700px) { .x1-grid.x1-pair { grid-template-columns: minmax(0, 1fr); } .x1-cell { padding: 18px 16px; } }
+  @media (max-width: 440px) { .x1-grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { .x1-more, .x1-more[data-open="true"] { transition: none; } }
   /* Option 2: both lines one weight, justified to a single width; the second line steps back
      on opacity instead of weight. Archivo at wdth 100, same width axis as the hero h1. */
   .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 100%; letter-spacing: -0.03em; }
@@ -114,6 +136,15 @@
 
   <div style="position: fixed; inset: 0; pointer-events: none; z-index: 0; background: radial-gradient(900px 520px at 50% -18%, rgba(247,215,168,0.10), transparent 70%);"></div>
 
+  <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="display: none;">
+    <input type="text" name="bot-field">
+    <input type="text" name="name">
+    <input type="email" name="email">
+    <input type="text" name="company">
+    <input type="text" name="intent">
+    <textarea name="message"></textarea>
+  </form>
+
   <div role="note" style="position: relative; z-index: 41; padding: 9px 20px; text-align: center; font-size: 12.5px; line-height: 1.4; letter-spacing: 0.01em; color: color-mix(in srgb, var(--color-text) 78%, transparent); background: color-mix(in srgb, var(--glow) 12%, var(--color-bg)); border-bottom: 1px solid var(--color-divider);">
     <strong style="color: var(--color-accent-800); font-weight: 600;">RoboLeanX is now Honest Machines.</strong>
   </div>
@@ -136,8 +167,8 @@
         <a href="#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
         <a href="about.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">About</a>
         <a href="roi-calculator.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">ROI Calculator</a>
-        <a href="contact.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
-        <a data-r="panelcta" href="contact.html#demo" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
+        <a href="#contact" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
+        <a data-r="panelcta" href="#contact" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
       </div>
     </nav>
   </header>
@@ -153,7 +184,7 @@
         Turn cameras into AI agents that understand operations, detect problems and trigger actions in real time — all with a simple prompt.
       </p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-        <a href="contact.html#demo" class="btn btn-ink" style="white-space: nowrap; padding: 11px 20px; font-size: 14.5px; ">Request private demo</a>
+        <a href="#contact" class="btn btn-ink" style="white-space: nowrap; padding: 11px 20px; font-size: 14.5px; ">Request private demo</a>
         <a href="#video" class="btn btn-secondary" style="white-space: nowrap; padding: 11px 20px; font-size: 14.5px;">See how Honest Machines works</a>
       </div>
     </div>
@@ -169,7 +200,7 @@
     </ul>
   </section>
 
-  <section id="video" aria-label="Product video" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 40px 32px 0;">
+  <section id="video" aria-label="Product video" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 40px 32px 0; scroll-margin-top: 40px;">
     <div style="position: relative; border-radius: var(--radius-lg); border: 1px solid var(--color-divider); padding: 10px; background: var(--color-surface); box-shadow: var(--shadow-md);">
       <iframe src="https://player.vimeo.com/video/1223043005?h=9174ca2405&amp;background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;autopause=0&amp;dnt=1" title="Honest Machines vision AI agent demo" allow="autoplay; fullscreen; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-sm);"></iframe>
     </div>
@@ -177,7 +208,7 @@
 
   <section id="platform" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 72px 32px 0;">
     <div class="eyebrow" style="margin-bottom: 12px;">How it works</div>
-    <h2 style="font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 22px;">From camera to agent in three steps.</h2>
+    <h2 style="font-weight: 300; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 22px;">From camera to agent in three steps.</h2>
     <ol class="flow">
       <li><span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></span><span class="flow-n">01</span><strong>Connect a camera</strong></li>
       <li class="flow-lit"><span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="flow-n">02</span><strong>Describe the task in English</strong></li>
@@ -191,15 +222,52 @@
     <h2 style="font-weight: 300; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 22ch; margin: 0 0 16px;">Vision agents for every floor.</h2>
     <p style="font-size: 16px; line-height: 1.65; max-width: 58ch; color: color-mix(in srgb, var(--color-text) 68%, transparent); margin: 0 0 32px;">Every floor asks the same three questions. Pick one to see the agents that answer it, industry by industry.</p>
     <px-verticals>
-      <div slot="quality" class="hw-card">
-        <img class="hw-img" src="assets/x1-camera.png" alt="Honest Machines X1 AI camera" width="1000" height="1000" loading="lazy">
-        <div class="hw-body">
-          <div class="eyebrow" style="margin-bottom: 12px;">Inspection Kit · New</div>
-          <h3 class="hw-title">Meet X1.<br>Camera + AI computer in one box. <span style="color: var(--color-accent-800);">Inspection, done.</span></h3>
-          <p class="hw-sub">A plug-and-play AI camera for quality inspection. Mount it, plug it in, tell it what to check.</p>
-          <div class="hw-actions">
-            <a href="inspection-kit.html" class="btn btn-ink">Learn more</a>
-            <a href="contact.html#demo" class="btn btn-secondary">Request private demo</a>
+      <div slot="quality" id="x1" class="x1">
+        <div class="hw-card">
+          <img class="hw-img" src="assets/x1-camera.png" alt="Honest Machines X1 AI camera" width="1000" height="1000" loading="lazy">
+          <div class="hw-body">
+            <div class="eyebrow" style="margin-bottom: 12px;">Inspection Kit · New</div>
+            <h3 class="hw-title">Meet X1.<br>Camera + AI computer in one box. <span style="color: var(--color-accent-800);">Inspection, done.</span></h3>
+            <p class="hw-sub">A plug-and-play AI camera for quality inspection. Mount it, plug it in, tell it what to check.</p>
+            <div class="hw-actions">
+              <button type="button" class="btn btn-ink" onClick="{{ toggleX1 }}" aria-expanded="{{ x1Open }}" aria-controls="x1-details">{{ x1Label }}</button>
+              <a href="#contact" class="btn btn-secondary">Request private demo</a>
+            </div>
+          </div>
+        </div>
+        <div id="x1-details" class="x1-more" data-open="{{ x1Open }}">
+          <div class="x1-clip">
+            <div class="x1-in">
+              <div class="x1-grid">
+                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/></svg><strong>Sees the small stuff</strong><span>8 MP industrial sensor.</span></div>
+                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><strong>Brings its own light</strong><span>Built-in LEDs, any shift.</span></div>
+                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg><strong>Thinks on the spot</strong><span>Onboard NVIDIA GPU. No server.</span></div>
+                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>Video stays in the plant</strong><span>Processed where it's captured.</span></div>
+              </div>
+              <div class="x1-grid x1-pair">
+                <div class="x1-cell">
+                  <h4 class="x1-label">Best for</h4>
+                  <ul class="x1-chips"><li class="tag tag-neutral">Assembly verification</li><li class="tag tag-neutral">Label, barcode and date-code reading</li><li class="tag tag-neutral">Kitting and packing checks</li><li class="tag tag-neutral">Surface defect detection</li></ul>
+                </div>
+                <div class="x1-cell">
+                  <h4 class="x1-label">Ideal setup</h4>
+                  <ul class="x1-chips"><li class="tag tag-neutral">Fixed station</li><li class="tag tag-neutral">Parts within 1 m</li><li class="tag tag-neutral">Indoor (IP54)</li><li class="tag tag-neutral">Up to 5 parts/sec</li></ul>
+                </div>
+              </div>
+              <div class="x1-cell">
+                <h4 class="x1-label">At a glance</h4>
+                <dl class="x1-specs">
+                  <div><dt>Sensor</dt><dd>Sony color, 1/1.8"</dd></div>
+                  <div><dt>Frame rate</dt><dd>30 fps</dd></div>
+                  <div><dt>Lens</dt><dd>Fixed or variable focus</dd></div>
+                  <div><dt>Memory</dt><dd>8 GB</dd></div>
+                  <div><dt>Storage</dt><dd>256 GB SSD</dd></div>
+                  <div><dt>Network</dt><dd>Gigabit Ethernet</dd></div>
+                  <div><dt>USB</dt><dd>USB-C and USB-A (3.0)</dd></div>
+                  <div><dt>Display</dt><dd>HDMI out</dd></div>
+                </dl>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -232,7 +300,7 @@
     <div data-r="stack" style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center; padding: 46px 44px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 45%, var(--color-bg))); box-shadow: var(--shadow-sm);">
       <div>
         <div class="eyebrow" style="margin-bottom: 18px;">ROI calculator</div>
-        <h2 style="font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.025em; margin: 0 0 16px; max-width: 22ch;">What is it costing you to not know yet?</h2>
+        <h2 style="font-weight: 300; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; max-width: 22ch;">What is it costing you to not know yet?</h2>
         <p style="font-size: 15.5px; line-height: 1.62; max-width: 46ch; color: color-mix(in srgb, var(--color-text) 68%, transparent); margin: 0 0 28px;">Plug in your own defect rates, stoppages and labor numbers, and see the annual value of catching failures as they happen. It takes about a minute.</p>
         <a href="roi-calculator.html" class="btn btn-ink" style="display: inline-flex; white-space: nowrap; padding: 11px 20px; font-size: 14.5px; ">Estimate your ROI</a>
       </div>
@@ -247,14 +315,62 @@
     </div>
   </section>
 
-  <section id="demo" class="dark-band" style="position: relative; z-index: 1; margin: 110px 0 0; padding: 104px 32px; background: radial-gradient(760px 300px at 50% 118%, rgba(240,196,138,0.55), transparent 70%), radial-gradient(1200px 520px at 50% 130%, rgba(226,168,98,0.22), transparent 72%), var(--color-bg); border-top: 1px solid var(--color-divider); text-align: left; overflow: hidden;">
+  <section id="contact" class="dark-band" style="position: relative; z-index: 1; margin: 110px 0 0; padding: 104px 32px; background: radial-gradient(760px 300px at 50% 118%, rgba(240,196,138,0.55), transparent 70%), radial-gradient(1200px 520px at 50% 130%, rgba(226,168,98,0.22), transparent 72%), var(--color-bg); border-top: 1px solid var(--color-divider); text-align: left; overflow: hidden; scroll-margin-top: 80px;">
+    <a id="demo" aria-hidden="true" tabindex="-1" style="position: absolute; top: -80px;"></a>
     <img class="hm-cta-mark" src="assets/honest-machines-dimensional-white.svg" alt="" aria-hidden="true" loading="lazy">
     <div style="position: relative; max-width: 1156px; margin: 0 auto;">
-      <h2 style="font-weight: 300; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 14px;">Put an <span style="color: var(--glow);">agent</span> on every camera.</h2>
-      <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 32px;">Join the teams putting Honest Machines agents on the floor first.</p>
-      <div style="display: flex; gap: 10px; justify-content: flex-start; flex-wrap: wrap;">
-        <a href="contact.html#demo" class="btn btn-paper" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Request private demo</a>
-        <a href="roi-calculator.html" class="btn btn-secondary" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px;">Estimate your ROI</a>
+      <div data-r="stack" style="display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 56px; align-items: start;">
+
+        <div>
+          <h2 style="font-weight: 300; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 14px;">Put an <span style="color: var(--glow);">agent</span> on every camera.</h2>
+          <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 26px; max-width: 42ch;">Tell us the line, the part, and the problem. We reply within two business days with a concrete next step.</p>
+          <a href="roi-calculator.html" class="btn btn-secondary" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px;">Estimate your ROI</a>
+        </div>
+
+        <div style="padding: 32px 30px 34px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 40%, var(--color-bg))); box-shadow: var(--shadow-sm);">
+          <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+            <div>
+              <div class="eyebrow" style="margin-bottom: 20px;">Request a private demo</div>
+              <div data-r="two" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+                <div class="field">
+                  <label for="c-name">Name <span style="color: #ff8a70;">*</span></label>
+                  <input id="c-name" class="input" type="text" value="{{ name }}" onChange="{{ setName }}" placeholder="Jane Okafor" style="{{ nameStyle }}">
+                </div>
+                <div class="field">
+                  <label for="c-email">Work email <span style="color: #ff8a70;">*</span></label>
+                  <input id="c-email" class="input" type="email" value="{{ email }}" onChange="{{ setEmail }}" placeholder="jane@company.com" style="{{ emailStyle }}">
+                </div>
+              </div>
+              <div class="field" style="margin-bottom: 14px;">
+                <label for="c-company">Company <span style="color: #ff8a70;">*</span></label>
+                <input id="c-company" class="input" type="text" value="{{ company }}" onChange="{{ setCompany }}" placeholder="Piedmont Precision" style="{{ companyStyle }}">
+              </div>
+              <div class="field" style="margin-bottom: 16px;">
+                <label for="c-msg">What industry or application should we focus on?</label>
+                <textarea id="c-msg" class="input" value="{{ message }}" onChange="{{ setMessage }}" placeholder="Electronics assembly, automotive inspection, packaging line, or another factory workflow."></textarea>
+              </div>
+              <sc-if value="{{ showError }}" hint-placeholder-val="{{ false }}">
+                <div style="font-size: 13px; color: #ff8a70; margin-bottom: 16px;">{{ errorText }}</div>
+              </sc-if>
+              <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap;">
+                <button type="button" onClick="{{ submit }}" class="btn btn-paper" style="white-space: nowrap; padding: 11px 22px; font-size: 14.5px;">{{ submitLabel }}</button>
+                <span style="font-size: 12.5px; color: color-mix(in srgb, var(--color-text) 52%, transparent);">{{ hint }}</span>
+              </div>
+            </div>
+          </sc-if>
+          <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+            <div style="padding: 26px 4px 20px;">
+              <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 18px;">
+                <span style="width: 9px; height: 9px; border-radius: 50%; background: var(--color-accent-500); animation: pulseRing 2.4s ease-out infinite;"></span>
+                <span style="font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-300);">Request received</span>
+              </div>
+              <h3 style="font-size: 28px; letter-spacing: -0.022em; margin: 0 0 12px;">{{ thanksTitle }}</h3>
+              <p style="font-size: 15.5px; line-height: 1.6; color: color-mix(in srgb, var(--color-text) 68%, transparent); max-width: 42ch; margin: 0 0 22px;">We'll come back within two business days with a concrete next step. If it's urgent, mail us directly at info@honestmachines.ai.</p>
+              <button type="button" onClick="{{ reset }}" class="btn btn-secondary" style="white-space: nowrap; padding: 10px 18px; font-size: 14px;">Send another</button>
+            </div>
+          </sc-if>
+        </div>
+
       </div>
     </div>
   </section>
@@ -285,7 +401,46 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;autoRotate&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Behavior&quot;}}">
 class Component extends DCLogic {
-  state = { menu: false };
+  state = { menu: false, x1: false, name: "", company: "", email: "", message: "", touched: false, sent: false, sending: false, failed: false };
+
+  // The page renders after load, so the browser can't find the #section in a link from another
+  // page. Jump there once rendered, and hold position while late content settles, until the
+  // visitor interacts. /#x1 (old Inspection Kit links) also opens the X1 details.
+  componentDidMount() {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+    if (id === "x1") this.setState({ x1: true });
+    const jump = () => {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({ behavior: "instant", block: "start" });
+    };
+    const watcher = new ResizeObserver(jump);
+    const events = ["wheel", "touchstart", "pointerdown", "keydown"];
+    const stop = () => {
+      watcher.disconnect();
+      events.forEach(e => window.removeEventListener(e, stop));
+    };
+    events.forEach(e => window.addEventListener(e, stop, { passive: true }));
+    watcher.observe(document.body);
+    requestAnimationFrame(jump);
+    setTimeout(stop, 3000);
+  }
+
+  set(key) { return e => this.setState({ [key]: e.target.value }); }
+
+  fieldStyle(invalid) { return invalid ? "border-color:#ff8a70" : ""; }
+
+  postForm() {
+    const s = this.state;
+    const body = new URLSearchParams({
+      "form-name": "contact", name: s.name || "", email: s.email || "",
+      company: s.company || "", intent: "Demo request", message: s.message || ""
+    }).toString();
+    this.setState({ sending: true, failed: false });
+    fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
+      .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); this.setState({ sending: false, sent: true }); })
+      .catch(() => this.setState({ sending: false, failed: true }));
+  }
 
   menuBar(rot, y) {
     return ["display:block", "height:2px", "border-radius:2px", "background:var(--color-text)",
@@ -294,10 +449,21 @@ class Component extends DCLogic {
   }
 
   renderVals() {
+    const s = this.state;
+    const emailOk = /.+@.+\..+/.test(s.email.trim());
+    const missing = [];
+    if (!s.name.trim()) missing.push("name");
+    if (!emailOk) missing.push("a valid work email");
+    if (!s.company.trim()) missing.push("company");
+    const ready = missing.length === 0;
+    const t = s.touched;
     return {
       menuOpen: !!this.state.menu,
       toggleMenu: () => this.setState({ menu: !this.state.menu }),
       closeMenu: () => { if (this.state.menu) this.setState({ menu: false }); },
+      x1Open: !!s.x1,
+      x1Label: s.x1 ? "Show less" : "Learn more",
+      toggleX1: () => this.setState({ x1: !this.state.x1 }),
       burgerTop: this.menuBar(this.state.menu ? 45 : 0, this.state.menu ? 7 : 0),
       burgerMid: this.menuBar(0, 0) + ";opacity:" + (this.state.menu ? 0 : 1),
       burgerBot: this.menuBar(this.state.menu ? -45 : 0, this.state.menu ? -7 : 0),
@@ -306,7 +472,24 @@ class Component extends DCLogic {
         { label: "Typical annual value — Vision AI", value: "$363K/yr" },
         { label: "Where it runs", value: "On-prem or cloud" },
         { label: "Time to plug in your numbers", value: "< 1 min" }
-      ]
+      ],
+      sent: s.sent,
+      notSent: !s.sent,
+      name: s.name, company: s.company, email: s.email, message: s.message,
+      setName: this.set("name"), setCompany: this.set("company"),
+      setEmail: this.set("email"), setMessage: this.set("message"),
+      nameStyle: this.fieldStyle(t && !s.name.trim()),
+      emailStyle: this.fieldStyle(t && !emailOk),
+      companyStyle: this.fieldStyle(t && !s.company.trim()),
+      showError: (t && !ready) || s.failed,
+      errorText: ready
+        ? "That didn't go through. Please try again, or email info@honestmachines.ai."
+        : "Please add " + missing.join(", ") + ".",
+      submitLabel: s.sending ? "Sending…" : "Request private demo",
+      hint: ready ? "We reply within two business days." : "Fields marked * are required.",
+      thanksTitle: s.name ? "Thanks, " + s.name.split(" ")[0] + "." : "Thanks \u2014 we've got it.",
+      submit: () => { if (s.sending) return; this.setState({ touched: true, failed: false }); if (ready) this.postForm(); },
+      reset: () => this.setState({ sent: false, touched: false, message: "" })
     };
   }
 }

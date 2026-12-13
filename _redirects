@@ -7,8 +7,8 @@
 
 # Direct equivalents
 /about                   /about.html                301
-/contact                 /contact.html              301
-/join-pilot              /contact.html#pilot        301
+/contact                 /#contact                  301
+/join-pilot              /#contact                  301
 
 # Vision / operator pages → home page use cases (the Solutions page was retired)
 /operatorai              /#agents                   301
@@ -21,10 +21,12 @@
 /solutions.html          /#agents                   301
 /robotics                /                          301
 
-# Inspection Kit page
-/hardware                /inspection-kit.html       301
-/hardware.html           /inspection-kit.html       301
-/inspection-kit          /inspection-kit.html       301
+# Inspection Kit page → X1 section on the home page
+/hardware                /#x1                       301
+/hardware.html           /#x1                       301
+/inspection-kit          /#x1                       301
+/inspection-kit.html     /#x1                       301
 
 # Retired
 /store                   /                          301
+/contact.html            /#contact                  301

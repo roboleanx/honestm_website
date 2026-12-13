@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,10 +27,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="honest-machines.css">
 <style>
-  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 125%; letter-spacing: -0.03em; }
-  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; filter: invert(1); }
-  .hm-h { font-size: 29.5px; font-weight: 800; }
-  .hm-m { font-size: 24px; font-weight: 300; }
+  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 100%; letter-spacing: -0.03em; }
+  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; }
+  .hm-h { font-size: 29.5px; font-weight: 300; }
+  .hm-m { font-size: 24px; font-weight: 300; opacity: 0.55; }
   input[type="range"] { accent-color: var(--color-accent); height: 4px; }
   input[type="number"]::-webkit-inner-spin-button, input[type="number"]::-webkit-outer-spin-button { opacity: 0.6; }
 </style>
@@ -67,8 +67,8 @@
   <header style="position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 78%, transparent); border-bottom: 1px solid var(--color-divider);">
     <nav style="max-width: 1220px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; row-gap: 8px; gap: 22px; padding: 8px 32px;">
       <a href="index.html" data-r="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--color-text); margin-right: auto;">
-        <img class="hm-mark" src="assets/honest-machines-fluid-h.svg" alt="" width="41" height="37">
-        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">Honest</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">Machines</text></svg>
+        <img class="hm-mark" src="assets/honest-machines-dimensional-white.svg" alt="" width="41" height="35">
+        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">HONEST</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">MACHINES</text></svg>
       </a>
       <button type="button" data-r="burger" onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 1px solid var(--color-divider); border-radius: 10px; cursor: pointer;">
         <span style="display: grid; gap: 5px; width: 20px;">
@@ -79,18 +79,18 @@
       </button>
       <div data-r="navpanel" data-open="{{ menuOpen }}" onClick="{{ closeMenu }}" style="{{ panelStyle }}">
         <a href="index.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Home</a>
-        <a href="/#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
+        <a href="index.html#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
         <a href="about.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">About</a>
         <a href="roi-calculator.html" data-r="navlink" style="color: var(--color-accent); text-decoration: none; font-size: 13.5px; white-space: nowrap;">ROI Calculator</a>
-        <a href="contact.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
-        <a data-r="panelcta" href="contact.html" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
+        <a href="index.html#contact" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
+        <a data-r="panelcta" href="index.html#contact" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
       </div>
     </nav>
   </header>
 
   <section style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 88px 32px 0; animation: revealUp 0.7s cubic-bezier(0.2,0.7,0.2,1) both;">
     <div class="eyebrow" style="margin-bottom: 20px;">ROI calculator</div>
-    <h1 style="font-size: clamp(36px, 4.4vw, 58px); line-height: 1.06; letter-spacing: -0.03em; max-width: 24ch; margin: 0 0 20px;">{{ headline }}</h1>
+    <h1 style="font-weight: 300; font-size: clamp(36px, 4.4vw, 58px); line-height: 1.06; letter-spacing: -0.02em; max-width: 24ch; margin: 0 0 20px;">{{ headline }}</h1>
     <p style="font-size: 17px; line-height: 1.6; max-width: 56ch; color: color-mix(in srgb, var(--color-text) 72%, transparent); margin: 0;">{{ subhead }}</p>
   </section>
 
@@ -144,9 +144,9 @@
   </section>
 
   <section style="position: relative; z-index: 1; margin: 104px 0 0; padding: 76px 32px; text-align: center; background: radial-gradient(760px 300px at 50% 118%, rgba(247,215,168,0.30), transparent 70%), var(--color-bg); border-top: 1px solid var(--color-divider);">
-    <h2 style="font-size: clamp(28px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.028em; margin: 0 0 12px;">Not sure which number applies to your floor?</h2>
+    <h2 style="font-weight: 300; font-size: clamp(28px, 3.2vw, 42px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 12px;">Not sure which number applies to your floor?</h2>
     <p style="font-size: 17px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 74%, transparent); margin: 0 0 26px;">Walk us through your line and we'll build the case with your real numbers.</p>
-    <a href="contact.html" class="btn btn-ink" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Talk to us</a>
+    <a href="index.html#contact" class="btn btn-ink" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Talk to us</a>
   </section>
 
   <footer style="position: relative; z-index: 1; border-top: 1px solid var(--color-divider);">
@@ -299,7 +299,7 @@ class Component extends DCLogic {
         ? "What Honest Machines agents save you by catching these failures before they turn into cost."
         : "That's not much value on the table yet. Nudge the counts or costs above toward your real numbers.",
       stats,
-      ctaHref: "contact.html#demo",
+      ctaHref: "index.html#contact",
       ctaLabel: "Scope Honest Machines to capture " + fmtMoney(total) + "/yr"
     };
   }

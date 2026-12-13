@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,10 +27,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="honest-machines.css">
 <style>
-  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 125%; letter-spacing: -0.03em; }
-  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; filter: invert(1); }
-  .hm-h { font-size: 29.5px; font-weight: 800; }
-  .hm-m { font-size: 24px; font-weight: 300; }
+  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 100%; letter-spacing: -0.03em; }
+  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; }
+  .hm-h { font-size: 29.5px; font-weight: 300; }
+  .hm-m { font-size: 24px; font-weight: 300; opacity: 0.55; }
 @media (max-width: 900px) {
   [data-r~="stack"] { grid-template-columns: 1fr !important; }
   [data-r~="two"] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
@@ -58,8 +58,8 @@
   <header style="position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 78%, transparent); border-bottom: 1px solid var(--color-divider);">
     <nav style="max-width: 1220px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; row-gap: 8px; gap: 22px; padding: 8px 32px;">
       <a href="index.html" data-r="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--color-text); margin-right: auto;">
-        <img class="hm-mark" src="assets/honest-machines-fluid-h.svg" alt="" width="41" height="37">
-        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">Honest</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">Machines</text></svg>
+        <img class="hm-mark" src="assets/honest-machines-dimensional-white.svg" alt="" width="41" height="35">
+        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">HONEST</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">MACHINES</text></svg>
       </a>
       <button type="button" data-r="burger" onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 1px solid var(--color-divider); border-radius: 10px; cursor: pointer;">
         <span style="display: grid; gap: 5px; width: 20px;">
@@ -70,11 +70,11 @@
       </button>
       <div data-r="navpanel" data-open="{{ menuOpen }}" onClick="{{ closeMenu }}" style="{{ panelStyle }}">
         <a href="index.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Home</a>
-        <a href="/#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
+        <a href="index.html#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
         <a href="about.html" data-r="navlink" style="color: var(--color-accent); text-decoration: none; font-size: 13.5px; white-space: nowrap;">About</a>
         <a href="roi-calculator.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">ROI Calculator</a>
-        <a href="contact.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
-        <a data-r="panelcta" href="contact.html" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
+        <a href="index.html#contact" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
+        <a data-r="panelcta" href="index.html#contact" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
       </div>
     </nav>
   </header>
@@ -82,7 +82,7 @@
   <section data-r="stack" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 88px 32px 0; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center;">
     <div style="animation: revealUp 0.7s cubic-bezier(0.2,0.7,0.2,1) both;">
       <div class="eyebrow" style="margin-bottom: 20px;">About us</div>
-      <h1 style="font-size: clamp(42px, 4.8vw, 68px); line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 22px;">Vision AI agents.<br><span style="color: var(--color-accent-800);">Built for industry.</span></h1>
+      <h1 style="font-weight: 300; font-size: clamp(42px, 4.8vw, 68px); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 22px;">Vision AI agents.<br><span style="color: var(--color-accent-800);">Built for industry.</span></h1>
       <p style="font-size: 18px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 74%, transparent); margin: 0 0 18px;">We started with a simple belief: the next leap in manufacturing will not come from more dashboards. It will come from agents that understand the work.</p>
       <p style="font-size: 16px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 62%, transparent); margin: 0;">Honest Machines is our vision AI platform. Its agents watch the floor for quality, safety and operations, and run the workflow that follows.</p>
     </div>
@@ -97,7 +97,7 @@
 
   <section style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 96px 32px 0;">
     <div class="eyebrow" style="margin-bottom: 18px;">What we believe</div>
-    <h2 style="font-size: clamp(28px, 3vw, 42px); line-height: 1.1; letter-spacing: -0.025em; max-width: 26ch; margin: 0 0 44px;">Intelligence belongs on the floor, not in a dashboard.</h2>
+    <h2 style="font-weight: 300; font-size: clamp(28px, 3vw, 42px); line-height: 1.1; letter-spacing: -0.02em; max-width: 26ch; margin: 0 0 44px;">Intelligence belongs on the floor, not in a dashboard.</h2>
     <div data-r="two" style="display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px;">
       <sc-for list="{{ beliefs }}" as="b" hint-placeholder-count="3">
         <div style="padding: 28px 26px 32px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 45%, var(--color-bg))); box-shadow: var(--shadow-sm); transition: transform 0.35s cubic-bezier(0.2,0.7,0.2,1), box-shadow 0.35s;" style-hover="transform: translateY(-6px); box-shadow: var(--shadow-md);">
@@ -112,14 +112,14 @@
   <section style="position: relative; z-index: 1; margin: 104px 0 0; padding: 88px 32px; background: radial-gradient(760px 300px at 50% 118%, rgba(247,215,168,0.30), transparent 70%), var(--color-bg); border-top: 1px solid var(--color-divider);">
     <div style="max-width: 1156px; margin: 0 auto;">
       <div style="font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-200); margin-bottom: 20px;">Mission</div>
-      <h2 style="font-size: clamp(32px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.03em; max-width: 28ch; margin: 0;">Bring practical vision AI to every industrial floor.</h2>
+      <h2 style="font-weight: 300; font-size: clamp(32px, 3.8vw, 54px); line-height: 1.06; letter-spacing: -0.02em; max-width: 28ch; margin: 0;">Bring practical vision AI to every industrial floor.</h2>
     </div>
   </section>
 
   <section data-r="stack" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 96px 32px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start;">
     <div>
       <div class="eyebrow" style="margin-bottom: 18px;">Where we are</div>
-      <h2 style="font-size: clamp(26px, 2.7vw, 38px); line-height: 1.12; letter-spacing: -0.024em; margin: 0 0 18px; max-width: 22ch;">Live with customers today.</h2>
+      <h2 style="font-weight: 300; font-size: clamp(26px, 2.7vw, 38px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 18px; max-width: 22ch;">Live with customers today.</h2>
       <p style="font-size: 16px; line-height: 1.65; color: color-mix(in srgb, var(--color-text) 66%, transparent); max-width: 44ch; margin: 0 0 24px;">Honest Machines agents are live with customers for quality, safety and operations. Every deployment gets real engineering attention: on your floor, with your parts, against your standards.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 6px;">
         <span class="tag tag-outline">NVIDIA Inception</span>
@@ -138,9 +138,9 @@
   </section>
 
   <section style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 104px 32px 96px; text-align: center;">
-    <h2 style="font-size: clamp(30px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -0.028em; margin: 0 0 26px;">Build the <span style="color: var(--color-accent-800);">intelligent factory</span> with us.</h2>
+    <h2 style="font-weight: 300; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 26px;">Build the <span style="color: var(--color-accent-800);">intelligent factory</span> with us.</h2>
     <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
-      <a href="contact.html#demo" class="btn btn-ink" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Request private demo</a>
+      <a href="index.html#contact" class="btn btn-ink" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px; ">Request private demo</a>
       <a href="roi-calculator.html" class="btn btn-secondary" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px;">Estimate your ROI</a>
     </div>
   </section>

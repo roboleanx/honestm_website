@@ -5,8 +5,6 @@ every file is served as-is.
 
     index.html            Home
     about.html            About
-    contact.html          Contact
-    inspection-kit.html   Inspection Kit / X1 camera
     roi-calculator.html   ROI calculator
 
     honest-machines.css   Shared theme tokens and base styles
@@ -18,7 +16,7 @@ every file is served as-is.
 
     _redirects            301s from the previous Squarespace URLs
     robots.txt            Allow all + sitemap pointer
-    sitemap.xml           Five public pages
+    sitemap.xml           Public pages
 
 ## Brand
 
