@@ -7,7 +7,7 @@
 <meta name="description" content="Why we believe intelligence belongs on the factory floor, not in a dashboard — and the team building it.">
 <link rel="canonical" href="https://honestmachines.ai/about.html">
 <meta name="theme-color" content="#09090a">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon-Machine-Scan-Light.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Honest Machines">
 <meta property="og:title" content="About Honest Machines — vision AI agents, built in Charlotte">
@@ -24,13 +24,11 @@
 <script src="_ds/nocturne-0ac039f3-543c-4351-9503-0f3348271f86/_ds_bundle.js"></script>
 <script src="./image-slot.js"></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Chakra+Petch:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="honest-machines.css">
 <style>
-  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 100%; letter-spacing: -0.03em; }
-  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; }
-  .hm-h { font-size: 29.5px; font-weight: 300; }
-  .hm-m { font-size: 24px; font-weight: 300; opacity: 0.55; }
+  .hm-mark { display: block; flex: none; height: 28px; width: auto; }
+  .hm-name { font-family: 'Chakra Petch', var(--font-heading); font-weight: 500; font-size: 18px; letter-spacing: 0.14em; white-space: nowrap; color: var(--color-text); }
 @media (max-width: 900px) {
   [data-r~="stack"] { grid-template-columns: 1fr !important; }
   [data-r~="two"] { grid-template-columns: repeat(2, minmax(0,1fr)) !important; }
@@ -41,7 +39,6 @@
   [data-r~="navpanel"] { position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important; flex-direction: column !important; align-items: stretch !important; gap: 0 !important; padding: 8px 20px 20px !important; background: color-mix(in srgb, var(--color-bg) 96%, transparent) !important; backdrop-filter: blur(14px); border-bottom: 1px solid var(--color-divider) !important; }
   [data-r~="navlink"] { font-size: 16.5px !important; opacity: 1 !important; padding: 15px 2px !important; border-top: 1px solid var(--color-divider) !important; }
   [data-r~="panelcta"] { display: inline-flex !important; justify-content: center; margin-top: 18px !important; padding: 13px 20px !important; font-size: 14.5px !important; }
-  .hm-word { width: 90px; }
   header > nav { position: relative !important; gap: 13px !important; row-gap: 12px !important; padding-top: 12px !important; padding-bottom: 12px !important; }
 }
 @media (max-width: 620px) {
@@ -58,8 +55,8 @@
   <header style="position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 78%, transparent); border-bottom: 1px solid var(--color-divider);">
     <nav style="max-width: 1220px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; row-gap: 8px; gap: 22px; padding: 8px 32px;">
       <a href="index.html" data-r="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--color-text); margin-right: auto;">
-        <img class="hm-mark" src="assets/honest-machines-dimensional-white.svg" alt="" width="41" height="35">
-        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">HONEST</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">MACHINES</text></svg>
+        <img class="hm-mark" src="assets/Honest-Machines-Scan-Light.svg" alt="">
+        <span class="hm-name">HONEST MACHINES</span>
       </a>
       <button type="button" data-r="burger" onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 1px solid var(--color-divider); border-radius: 10px; cursor: pointer;">
         <span style="display: grid; gap: 5px; width: 20px;">
@@ -84,7 +81,7 @@
       <div class="eyebrow" style="margin-bottom: 20px;">About us</div>
       <h1 style="font-weight: 300; font-size: clamp(42px, 4.8vw, 68px); line-height: 1.04; letter-spacing: -0.02em; margin: 0 0 22px;">Vision AI agents.<br><span style="color: var(--color-accent-800);">Built for industry.</span></h1>
       <p style="font-size: 18px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 74%, transparent); margin: 0 0 18px;">We started with a simple belief: the next leap in manufacturing will not come from more dashboards. It will come from agents that understand the work.</p>
-      <p style="font-size: 16px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 62%, transparent); margin: 0;">Honest Machines is our vision AI platform. Its agents watch the floor for quality, safety and operations, and run the workflow that follows.</p>
+      <p style="font-size: 16px; line-height: 1.62; max-width: 48ch; color: color-mix(in srgb, var(--color-text) 62%, transparent); margin: 0;">Honest Machines is our vision AI platform. Its agents watch the floor for safety and productivity, and run the workflow that follows.</p>
     </div>
     <div style="position: relative; border-radius: var(--radius-lg); border: 1px solid var(--color-divider); padding: 8px; box-shadow: var(--shadow-md); animation: revealUp 0.9s 0.1s cubic-bezier(0.2,0.7,0.2,1) both;">
       <img src="assets/charlotte-skyline.jpg" alt="Charlotte, North Carolina skyline at dusk" style="display: block; width: 100%; height: auto; border-radius: var(--radius-sm);">
@@ -120,7 +117,7 @@
     <div>
       <div class="eyebrow" style="margin-bottom: 18px;">Where we are</div>
       <h2 style="font-weight: 300; font-size: clamp(26px, 2.7vw, 38px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 18px; max-width: 22ch;">Live with customers today.</h2>
-      <p style="font-size: 16px; line-height: 1.65; color: color-mix(in srgb, var(--color-text) 66%, transparent); max-width: 44ch; margin: 0 0 24px;">Honest Machines agents are live with customers for quality, safety and operations. Every deployment gets real engineering attention: on your floor, with your parts, against your standards.</p>
+      <p style="font-size: 16px; line-height: 1.65; color: color-mix(in srgb, var(--color-text) 66%, transparent); max-width: 44ch; margin: 0 0 24px;">Honest Machines agents are live with customers for safety and productivity. Every deployment gets real engineering attention: on your floor, against your standards.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 6px;">
         <span class="tag tag-outline">NVIDIA Inception</span>
         <span class="tag tag-neutral">Charlotte, NC</span>
@@ -189,12 +186,12 @@ class Component extends DCLogic {
       beliefs: [
         { num: "01", title: "Machines should understand the work", body: "Not just record it. Perception without workflow context produces alerts nobody acts on." },
         { num: "02", title: "Plain English beats configuration", body: "If you can describe a check to a supervisor, you should be able to give it to an agent, with no rule engine to maintain." },
-        { num: "03", title: "Proof before deployment", body: "Every engagement starts with a real workflow validated on real parts, not a slideware business case." }
+        { num: "03", title: "Proof before deployment", body: "Every engagement starts with a real workflow validated on your floor, not a slideware business case." }
       ],
       facts: [
         { label: "Founded", value: "Charlotte, North Carolina" },
         { label: "Partner", value: "NVIDIA Inception program member" },
-        { label: "Deployed", value: "Honest Machines agents live with customers for quality, safety, and operations" },
+        { label: "Deployed", value: "Honest Machines agents live with customers for safety and productivity" },
         { label: "Model", value: "Proprietary vision-language model, built for edge inference" }
       ]
     };

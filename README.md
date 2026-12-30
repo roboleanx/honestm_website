@@ -3,14 +3,14 @@
 Company website for Honest Machines Inc. Static marketing site — no build step,
 every file is served as-is.
 
-    index.html            Home
-    about.html            About
-    roi-calculator.html   ROI calculator
+    index.html            Home (the only public page)
+    archive/              Retired pages, blocked from the public in _redirects
 
     honest-machines.css   Shared theme tokens and base styles
     support.js            Component runtime (required by every page)
-    scenes.js             Animated pixel scenes on the home page
+    scenes.js             Animated pixel scenes, used only by the archived home page
     image-slot.js         Image placeholder helper
+    videos/               Home page videos and their poster images
     assets/               Images, video, logo marks, favicon
     _ds/                  Nocturne design-system stylesheet + bundle
 
