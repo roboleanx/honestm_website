@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Honest Machines — Vision AI agents for industrial operations</title>
-<meta name="description" content="Turn cameras into AI agents that watch, catch problems, and start the fix, all with a prompt.">
+<title>Honest Machines — Factory Intelligence</title>
+<meta name="description" content="Industrial Vision AI that helps factories produce more and operate safely.">
 <link rel="canonical" href="https://honestmachines.ai/">
 <meta name="theme-color" content="#09090a">
-<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" href="assets/favicon-Machine-Scan-Light.ico" sizes="any">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Honest Machines">
-<meta property="og:title" content="Honest Machines — Vision AI agents for industrial operations">
-<meta property="og:description" content="Turn cameras into AI agents that watch, catch problems, and start the fix, all with a prompt.">
+<meta property="og:title" content="Honest Machines — Factory Intelligence">
+<meta property="og:description" content="Industrial Vision AI that helps factories produce more and operate safely.">
 <meta property="og:url" content="https://honestmachines.ai/">
 <meta property="og:image" content="https://honestmachines.ai/assets/og-honest-machines.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,11 +23,11 @@
 <link rel="stylesheet" href="_ds/nocturne-0ac039f3-543c-4351-9503-0f3348271f86/styles.css">
 <script src="_ds/nocturne-0ac039f3-543c-4351-9503-0f3348271f86/_ds_bundle.js"></script>
 <script src="./image-slot.js"></script>
-<script src="./scenes.js"></script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,300..800&family=Chakra+Petch:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="honest-machines.css">
 <style>
+  :root, body, * { font-family: 'Chakra Petch', var(--font-body) !important; }
 
   .flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
   .flow li { position: relative; display: grid; grid-template-columns: 40px minmax(0, 1fr); align-content: center; gap: 5px 14px; padding: 16px 18px; border-radius: 14px; background: var(--color-surface); box-shadow: var(--shadow-sm); }
@@ -88,19 +88,13 @@
   @media (max-width: 700px) { .x1-grid.x1-pair { grid-template-columns: minmax(0, 1fr); } .x1-cell { padding: 18px 16px; } }
   @media (max-width: 440px) { .x1-grid { grid-template-columns: minmax(0, 1fr); } }
   @media (prefers-reduced-motion: reduce) { .x1-more, .x1-more[data-open="true"] { transition: none; } }
-  /* Option 2: both lines one weight, justified to a single width; the second line steps back
-     on opacity instead of weight. Archivo at wdth 100, same width axis as the hero h1. */
-  .hm-word { display: block; width: 100.8px; height: auto; overflow: visible; fill: currentColor; font-family: var(--font-heading); font-stretch: 100%; letter-spacing: -0.03em; }
   /* Type scale: weight falls as size rises, so every tier carries the same optical
      mass. >=44px: 300 · 28-43px: 400 · 18-27px: 500 · <18px: 600. Body stays 400. */
   h2 { font-weight: 400; }
   .btn { font-weight: 500; }
   .lockup-name { font-weight: 500; }
-  .hm-h { font-size: 29.5px; font-weight: 300; }
-  .hm-m { font-size: 24px; font-weight: 300; opacity: 0.55; }
-  /* v3 mark ships white, so no invert. A dark variant is still needed for light grounds. */
-  .hm-mark { display: block; flex: none; width: 41.4px; height: auto; }
-  .hm-cta-mark { position: absolute; right: max(20px, calc(50% - 578px)); top: 50%; transform: translateY(-50%); width: min(300px, 40vw); height: auto; opacity: 0.25; pointer-events: none; }
+  .hm-mark { display: block; flex: none; height: 28px; width: auto; }
+  .hm-name { font-family: 'Chakra Petch', var(--font-heading); font-weight: 500; font-size: 18px; letter-spacing: 0.14em; white-space: nowrap; color: var(--color-text); }
   .hero-horizon { position: relative; width: 100%; height: 0; }
   .horizon-clip { position: absolute; left: 50%; top: -800px; width: 100vw; height: 1480px; transform: translateX(-50%); overflow: hidden; pointer-events: none; }
   .horizon { position: absolute; left: 50%; top: 630px; transform: translateX(-50%); width: max(2200px, 170vw); height: 1500px; border-radius: 50%; pointer-events: none;
@@ -123,11 +117,100 @@
   [data-r~="navpanel"] { position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important; flex-direction: column !important; align-items: stretch !important; gap: 0 !important; padding: 8px 20px 20px !important; background: color-mix(in srgb, var(--color-bg) 96%, transparent) !important; backdrop-filter: blur(14px); border-bottom: 1px solid var(--color-divider) !important; }
   [data-r~="navlink"] { font-size: 16.5px !important; opacity: 1 !important; padding: 15px 2px !important; border-top: 1px solid var(--color-divider) !important; }
   [data-r~="panelcta"] { display: inline-flex !important; justify-content: center; margin-top: 18px !important; padding: 13px 20px !important; font-size: 14.5px !important; }
-  .hm-word { width: 90px; }
   header > nav { position: relative !important; gap: 13px !important; row-gap: 12px !important; padding-top: 12px !important; padding-bottom: 12px !important; }
 }
 @media (max-width: 620px) {
   [data-r~="two"] { grid-template-columns: 1fr !important; }
+}
+</style>
+
+<style>
+/* Sections share one container and one heading scale. Full-width bands, not lines, mark where one ends. */
+.new-hero,.new-section { position:relative; z-index:1; max-width:1220px; margin:0 auto; scroll-margin-top:56px; box-sizing:border-box; }
+.new-section { padding:96px 32px; }
+.band { background:#171614; box-shadow:0 0 0 100vmax #171614; clip-path:inset(0 -100vmax); }
+.new-section h2 { font-size:clamp(30px,3.6vw,46px); line-height:1.12; font-weight:400; letter-spacing:-.025em; margin:14px 0 0; text-wrap:balance; }
+.new-section p { font-size:17px; line-height:1.6; color:color-mix(in srgb,var(--color-text) 76%,transparent); }
+.sec-head { max-width:720px; margin:0 0 44px; }
+.sec-head > p { margin:16px 0 0; max-width:58ch; }
+
+/* Hero */
+.new-hero { padding:112px 32px 40px; text-align:center; }
+.new-hero h1 { font-size:clamp(40px,8vw,80px); font-weight:300; line-height:1.04; letter-spacing:-.04em; margin:22px 0 48px; }
+.new-hero h1 span { color:var(--color-accent-800); }
+.hero-row { display:grid; gap:32px; justify-items:center; }
+.new-hero .eyebrow { justify-content:center; text-align:center; margin-left:auto; margin-right:auto; }
+.hero-row .new-actions { justify-content:center; }
+.hero-row p { margin:0; font-size:19px; line-height:1.6; color:color-mix(in srgb,var(--color-text) 75%,transparent); }
+.hero-row .hero-lead { max-width:40ch; text-wrap:balance; font-size:clamp(19.8px,2.25vw,28.8px); line-height:1.3; letter-spacing:-.015em; color:var(--color-text); }
+.hero-lead em { font-style:normal; color:var(--color-accent-800); }
+.hero-row .hero-promise { white-space:nowrap; font-size:26px; }
+.hero-promise i { font-style:normal; font-weight:400; opacity:.45; margin:0 16px; }
+/* Too narrow for one line: stack the phrases and drop the dividers. */
+@media(max-width:760px) { .hero-promise span { display:block; } .hero-promise i { display:none; } }
+.new-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+.new-actions .btn { padding:12px 22px; }
+
+/* Videos */
+.site-video { display:block; box-sizing:border-box; width:100%; height:auto; border:1px solid color-mix(in srgb,var(--glow) 32%,transparent); border-radius:18px; background:var(--color-surface); box-shadow:0 40px 120px -40px color-mix(in srgb,var(--glow) 35%,transparent); }
+.new-hero .site-video { margin-top:56px; }
+
+/* Two columns: heading left, text right */
+.duo { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+.duo > p, .duo > div > p { margin:0; font-size:19px; }
+.duo > div > p + p { margin-top:18px; }
+
+/* Cost of the problem */
+.cost { display:grid; grid-template-columns:2fr 1fr; gap:18px; }
+.cost > div { padding:28px 32px 32px; border-radius:16px; background:#171614; }
+.cost h3 { margin:0 0 20px; font-size:17px; font-weight:500; color:color-mix(in srgb,var(--color-text) 70%,transparent); }
+.new-section .cost p { margin:0; }
+.cost-link { display:grid; grid-template-columns:1fr 1px 1fr; gap:36px; }
+.cost-link i { background:linear-gradient(transparent,color-mix(in srgb,var(--glow) 55%,transparent),transparent); }
+.cost strong { display:block; font-size:clamp(36px,4.4vw,56px); font-weight:400; line-height:1.1; letter-spacing:-.03em; color:var(--color-accent-800); }
+.cost span { display:block; max-width:26ch; margin-top:10px; font-size:17px; line-height:1.45; color:color-mix(in srgb,var(--color-text) 80%,transparent); }
+.cost small { display:block; max-width:32ch; margin-top:10px; font-size:14px; line-height:1.45; color:color-mix(in srgb,var(--color-text) 60%,transparent); }
+.cost-foot { display:flex; align-items:center; flex-wrap:wrap; gap:14px 28px; margin-top:40px; }
+.cost-foot small { font-size:13px; line-height:1.5; color:color-mix(in srgb,var(--color-text) 60%,transparent); }
+
+/* Why us */
+.why { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:24px; }
+.why li { padding:24px; border-radius:16px; background:var(--color-bg); }
+.why h3 { margin:0 0 8px; font-size:20px; font-weight:500; letter-spacing:-.01em; color:var(--color-accent-800); }
+.new-section .why p { margin:0; font-size:16px; line-height:1.5; }
+@media(max-width:1000px) { .why { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* FAQ */
+.faq-section > div > p { margin:16px 0 0; }
+.faq-section { display:grid; grid-template-columns:.8fr 1.2fr; gap:64px; align-items:start; }
+.faq-list details { border-bottom:1px solid var(--color-divider); }
+.faq-list details:first-child { border-top:1px solid var(--color-divider); }
+.faq-list summary { position:relative; list-style:none; cursor:pointer; padding:22px 44px 22px 0; font-size:18px; line-height:1.4; transition:color .2s; }
+.faq-list summary::-webkit-details-marker { display:none; }
+.faq-list summary::before, .faq-list summary::after { content:""; position:absolute; right:6px; top:50%; width:12px; height:1.5px; border-radius:1px; background:var(--color-accent-800); transition:transform .25s cubic-bezier(.2,.7,.2,1), opacity .25s; }
+.faq-list summary::after { transform:rotate(90deg); }
+.faq-list details[open] summary::after { transform:rotate(0); opacity:0; }
+.faq-list summary:hover { color:var(--color-accent-800); }
+.faq-list details p { font-size:16px; max-width:56ch; margin:0 0 22px; }
+
+#contact { margin-top:0 !important; padding-top:96px !important; padding-bottom:96px !important; }
+a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-offset:5px; }
+@media(prefers-reduced-motion:reduce) { .faq-list summary::before, .faq-list summary::after { transition:none; } }
+@media(max-width:900px) { .cost { grid-template-columns:1fr; } }
+@media(max-width:700px) {
+  .cost > div { padding:22px 20px 26px; }
+  .cost-link { grid-template-columns:1fr; gap:22px; }
+  .cost-link i { height:1px; background:linear-gradient(90deg,color-mix(in srgb,var(--glow) 55%,transparent),transparent); }
+  .new-hero { padding:64px 20px 8px; }
+  .new-hero h1 { margin-bottom:28px; }
+  .hero-row { gap:20px; }
+  .new-section { padding-top:64px; padding-bottom:64px; }
+  .duo,.faq-section,.why { grid-template-columns:1fr; }
+  .duo,.faq-section { gap:24px; }
+  .sec-head { margin-bottom:32px; }
+  .new-hero .site-video { margin-top:36px; }
+  .site-video { border-radius:12px; }
+  #contact { padding-top:64px !important; padding-bottom:64px !important; }
 }
 </style>
 </helmet>
@@ -152,8 +235,9 @@
   <header style="position: sticky; top: 0; z-index: 40; backdrop-filter: blur(14px); background: color-mix(in srgb, var(--color-bg) 78%, transparent); border-bottom: 1px solid var(--color-divider);">
     <nav style="max-width: 1220px; margin: 0 auto; display: flex; align-items: center; flex-wrap: wrap; row-gap: 8px; gap: 22px; padding: 8px 32px;">
       <a href="#top" data-r="brand" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--color-text); margin-right: auto;">
-        <img class="hm-mark" src="assets/honest-machines-dimensional-white.svg" alt="" width="41" height="35">
-        <svg class="hm-word" viewBox="0 0 112 47" role="img" aria-label="Honest Machines"><text class="hm-h" x="0" y="22" textLength="112" lengthAdjust="spacingAndGlyphs">HONEST</text><text class="hm-m" x="0" y="45" textLength="112" lengthAdjust="spacingAndGlyphs">MACHINES</text></svg>
+        <img class="hm-mark" src="assets/Honest-Machines-Scan-Light.svg" alt="">
+
+        <span class="hm-name">HONEST MACHINES</span>
       </a>
       <button type="button" data-r="burger" onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuOpen }}" style="display: none; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; background: transparent; border: 1px solid var(--color-divider); border-radius: 10px; cursor: pointer;">
         <span style="display: grid; gap: 5px; width: 20px;">
@@ -164,173 +248,101 @@
       </button>
       <div data-r="navpanel" data-open="{{ menuOpen }}" onClick="{{ closeMenu }}" style="{{ panelStyle }}">
         <a href="#platform" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Platform</a>
-        <a href="#agents" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Use cases</a>
-        <a href="about.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">About</a>
-        <a href="roi-calculator.html" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">ROI Calculator</a>
+        <a href="#faq" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">FAQs</a>
+        <a href="#about" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">About</a>
         <a href="#contact" data-r="navlink" style="color: inherit; text-decoration: none; font-size: 13.5px; white-space: nowrap; opacity: 0.72;" style-hover="opacity: 1; color: var(--color-accent);">Contact</a>
-        <a data-r="panelcta" href="#contact" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Book demo</a>
+        <a data-r="panelcta" href="#contact" class="btn btn-ink" style="font-size: 13px; white-space: nowrap; ">Get a free site assessment</a>
       </div>
     </nav>
   </header>
 
-  <section id="top" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 148px 32px 64px; display: flex; flex-direction: column; gap: 280px;">
-    <div style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; text-align: center; animation: revealUp 0.7s cubic-bezier(0.2,0.7,0.2,1) both;">
-      <div class="eyebrow" style="margin-bottom: 18px;">Industrial Vision AI</div>
-      <h1 style="font-weight: 300; font-size: clamp(38px, 5.4vw, 78px); line-height: 1; letter-spacing: -0.015em; margin: 0 0 26px; text-wrap: balance;">
-        Machines That See.<br>
-        <span style="color: var(--color-accent-800);">Intelligence That Acts.</span>
-      </h1>
-      <p style="font-weight: 300; font-size: 18px; line-height: 1.6; max-width: 46ch; color: color-mix(in srgb, var(--color-text) 80%, transparent); margin: 0 0 34px;">
-        Turn cameras into AI agents that understand operations, detect problems and trigger actions in real time — all with a simple prompt.
-      </p>
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;">
-        <a href="#contact" class="btn btn-ink" style="white-space: nowrap; padding: 11px 20px; font-size: 14.5px; ">Request private demo</a>
-        <a href="#video" class="btn btn-secondary" style="white-space: nowrap; padding: 11px 20px; font-size: 14.5px;">See how Honest Machines works</a>
-      </div>
+  <main>
+  <section id="top" class="new-hero">
+    <div class="eyebrow">Industrial Vision AI</div>
+    <h1>Factories that see.<br><span>Intelligence that acts.</span></h1>
+    <div class="hero-row">
+      <p class="hero-lead">Unlock the full potential of every shift <em>with the cameras you already have.</em></p>
+      <div><p class="hero-promise"><span>More output</span><i aria-hidden="true">|</i><span>Less downtime</span><i aria-hidden="true">|</i><span>Everyone home safe</span></p>
+      <div class="new-actions"><a href="#platform" class="btn btn-ink">See it in action ↓</a><a href="#contact" class="btn btn-secondary">Get a free site assessment</a></div></div>
     </div>
-
-    <div class="hero-horizon" aria-hidden="true"><div class="horizon-clip"><div class="horizon"></div></div></div>
+    <!-- Both videos are started in componentDidMount. autoplay is left off here because the page re-renders this markup, which could load the file twice.
+         muted, loop and controls need ="true": the page runtime ignores them when written bare. -->
+    <video id="hero-video" class="site-video" muted="true" loop="true" playsinline preload="none" width="1920" height="1080" poster="videos/hero-poster.jpg"
+      aria-label="A factory in 3D. AI on the existing cameras spots a stopped line, a bottleneck, low stock and a worker too close to a forklift, and each one is resolved.">
+      <source src="videos/hero.webm" type="video/webm">
+      <source src="videos/hero.mp4" type="video/mp4">
+    </video>
   </section>
 
-  <section class="impact" aria-label="Impact">
-    <ul>
-      <li><span class="upto">Up to</span><strong>70%</strong><span>fewer safety incidents</span></li>
-      <li><span class="upto">Up to</span><strong>90%</strong><span>fewer defects reaching customers</span></li>
-      <li><span class="upto">Deploy in</span><strong>Minutes<sup>*</sup></strong><span>from prompt to live agent</span></li>
+  <section id="platform" class="new-section">
+    <div class="sec-head"><div class="eyebrow">How it works</div><h2>Turn your cameras into agents that watch the floor.</h2></div>
+    <video id="how-it-works-video" class="site-video" muted="true" playsinline controls="true" preload="none" width="1920" height="1080" poster="videos/how-it-works-poster.jpg"
+      aria-label="Four steps: connect your existing cameras, turn a sketch into a digital twin (optional), describe what you want, watch your AI agent in action.">
+      <source src="videos/how-it-works.webm" type="video/webm">
+      <source src="videos/how-it-works.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section id="cost" class="new-section">
+    <div class="sec-head"><div class="eyebrow">The opportunity</div><h2>What it costs when nobody sees it.</h2></div>
+    <div class="cost">
+      <div>
+        <h3>Productivity</h3>
+        <div class="cost-link">
+          <p><strong>27 hours</strong><span>lost to unplanned downtime each month at an average large plant</span></p>
+          <i aria-hidden="true"></i>
+          <p><strong>$21M</strong><span>a month is what that downtime costs the plant</span></p>
+        </div>
+      </div>
+      <div>
+        <h3>Safety</h3>
+        <p><strong>$48K</strong><span>average cost of one work injury needing medical care</span><small>$7.47B a year spent on serious injuries in US manufacturing</small></p>
+      </div>
+    </div>
+    <div class="cost-foot"><a href="#contact" class="btn btn-secondary">Find out what it costs you</a><small>Sources: Siemens, National Safety Council, Liberty Mutual</small></div>
+  </section>
+
+  <section id="why" class="new-section band">
+    <div class="sec-head"><div class="eyebrow">Why Honest Machines</div><h2>Your cameras. Your words.<br>Your data.</h2></div>
+    <ul class="why">
+      <li><h3>Use your cameras</h3><p>Build on the cameras already on your floor.</p></li>
+      <li><h3>Just describe it</h3><p>Tell the agent what to watch for. No custom model to train.</p></li>
+      <li><h3>Insights in 2 days</h3><p>From connected camera to first findings.</p></li>
+      <li><h3>Runs where it fits</h3><p>Cloud or on-prem. You choose.</p></li>
     </ul>
   </section>
 
-  <section id="video" aria-label="Product video" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 40px 32px 0; scroll-margin-top: 40px;">
-    <div style="position: relative; border-radius: var(--radius-lg); border: 1px solid var(--color-divider); padding: 10px; background: var(--color-surface); box-shadow: var(--shadow-md);">
-      <iframe src="https://player.vimeo.com/video/1223043005?h=9174ca2405&amp;background=1&amp;autoplay=1&amp;loop=1&amp;muted=1&amp;autopause=0&amp;dnt=1" title="Honest Machines vision AI agent demo" allow="autoplay; fullscreen; picture-in-picture" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: var(--radius-sm);"></iframe>
+  <section id="faq" class="new-section faq-section">
+    <div><div class="eyebrow">Practical answers</div><h2>Before we get started.</h2><p>Have a different question?<br><a href="#contact" class="new-text-link">Talk to our team ↗</a></p></div>
+    <div class="faq-list">
+      <details><summary>Can we use our existing cameras?</summary><p>In most cases, yes. We check them during your free site assessment.</p></details>
+      <details><summary>Will it work with our existing systems?</summary><p>Yes. Vision Agents can send what they see to your MES, ERP and team alerts.</p></details>
+      <details><summary>Will setup disrupt production?</summary><p>Very little. We work around your production lines and mount any cameras needed without stopping production.</p></details>
+      <details><summary>Do operators stay in control?</summary><p>Yes. Operators always stay in control. We can set up the system so a person reviews every AI decision.</p></details>
+      <details><summary>Do you identify individual people?</summary><p>No. We don’t use facial recognition. Our agents look for events, not identities.</p></details>
+      <details><summary>Where should we start?</summary><p>Start with a scoped pilot. We offer a free site assessment to help scope your first impactful use case.</p></details>
     </div>
   </section>
-
-  <section id="platform" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 72px 32px 0;">
-    <div class="eyebrow" style="margin-bottom: 12px;">How it works</div>
-    <h2 style="font-weight: 300; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 22px;">From camera to agent in three steps.</h2>
-    <ol class="flow">
-      <li><span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="10" rx="2"/><path d="M16 11l5-3v8l-5-3"/></svg></span><span class="flow-n">01</span><strong>Connect a camera</strong></li>
-      <li class="flow-lit"><span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span><span class="flow-n">02</span><strong>Describe the task in English</strong></li>
-      <li><span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></span><span class="flow-n">03</span><strong>It catches the problem and starts the fix</strong></li>
-    </ol>
+  <section id="about" class="new-section band duo">
+    <div><div class="eyebrow">About us</div><h2>Factories have more to give.</h2></div>
+    <div><p>We’ve spent over a decade in manufacturing and AI, and countless hours on factory floors making AI work and pay off for the business.</p><p>We build for every plant, not just the biggest. Use the cameras you have and start small.</p></div>
   </section>
-
-
-  <section id="agents" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 110px 32px 0;">
-    <div class="eyebrow" style="margin-bottom: 18px;">Where it works</div>
-    <h2 style="font-weight: 300; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 22ch; margin: 0 0 16px;">Vision agents for every floor.</h2>
-    <p style="font-size: 16px; line-height: 1.65; max-width: 58ch; color: color-mix(in srgb, var(--color-text) 68%, transparent); margin: 0 0 32px;">Every floor asks the same three questions. Pick one to see the agents that answer it, industry by industry.</p>
-    <px-verticals>
-      <div slot="quality" id="x1" class="x1">
-        <div class="hw-card">
-          <img class="hw-img" src="assets/x1-camera.png" alt="Honest Machines X1 AI camera" width="1000" height="1000" loading="lazy">
-          <div class="hw-body">
-            <div class="eyebrow" style="margin-bottom: 12px;">Inspection Kit · New</div>
-            <h3 class="hw-title">Meet X1.<br>Camera + AI computer in one box. <span style="color: var(--color-accent-800);">Inspection, done.</span></h3>
-            <p class="hw-sub">A plug-and-play AI camera for quality inspection. Mount it, plug it in, tell it what to check.</p>
-            <div class="hw-actions">
-              <button type="button" class="btn btn-ink" onClick="{{ toggleX1 }}" aria-expanded="{{ x1Open }}" aria-controls="x1-details">{{ x1Label }}</button>
-              <a href="#contact" class="btn btn-secondary">Request private demo</a>
-            </div>
-          </div>
-        </div>
-        <div id="x1-details" class="x1-more" data-open="{{ x1Open }}">
-          <div class="x1-clip">
-            <div class="x1-in">
-              <div class="x1-grid">
-                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M2.5 12S6 5 12 5s9.5 7 9.5 7-3.5 7-9.5 7-9.5-7-9.5-7z"/></svg><strong>Sees the small stuff</strong><span>8 MP industrial sensor.</span></div>
-                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><strong>Brings its own light</strong><span>Built-in LEDs, any shift.</span></div>
-                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg><strong>Thinks on the spot</strong><span>Onboard NVIDIA GPU. No server.</span></div>
-                <div class="x1-cell x1-perk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><strong>Video stays in the plant</strong><span>Processed where it's captured.</span></div>
-              </div>
-              <div class="x1-grid x1-pair">
-                <div class="x1-cell">
-                  <h4 class="x1-label">Best for</h4>
-                  <ul class="x1-chips"><li class="tag tag-neutral">Assembly verification</li><li class="tag tag-neutral">Label, barcode and date-code reading</li><li class="tag tag-neutral">Kitting and packing checks</li><li class="tag tag-neutral">Surface defect detection</li></ul>
-                </div>
-                <div class="x1-cell">
-                  <h4 class="x1-label">Ideal setup</h4>
-                  <ul class="x1-chips"><li class="tag tag-neutral">Fixed station</li><li class="tag tag-neutral">Parts within 1 m</li><li class="tag tag-neutral">Indoor (IP54)</li><li class="tag tag-neutral">Up to 5 parts/sec</li></ul>
-                </div>
-              </div>
-              <div class="x1-cell">
-                <h4 class="x1-label">At a glance</h4>
-                <dl class="x1-specs">
-                  <div><dt>Sensor</dt><dd>Sony color, 1/1.8"</dd></div>
-                  <div><dt>Frame rate</dt><dd>30 fps</dd></div>
-                  <div><dt>Lens</dt><dd>Fixed or variable focus</dd></div>
-                  <div><dt>Memory</dt><dd>8 GB</dd></div>
-                  <div><dt>Storage</dt><dd>256 GB SSD</dd></div>
-                  <div><dt>Network</dt><dd>Gigabit Ethernet</dd></div>
-                  <div><dt>USB</dt><dd>USB-C and USB-A (3.0)</dd></div>
-                  <div><dt>Display</dt><dd>HDMI out</dd></div>
-                </dl>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </px-verticals>
-  </section>
-
-
-  <section id="deploy" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 110px 32px 0;">
-    <div class="eyebrow" style="margin-bottom: 18px;">Deployment</div>
-    <h2 style="font-weight: 300; font-size: clamp(30px, 3.2vw, 44px); line-height: 1.1; letter-spacing: -0.02em; max-width: 22ch; margin: 0 0 16px;">Your floor, your rules.</h2>
-    <p style="font-size: 16px; line-height: 1.65; max-width: 56ch; color: color-mix(in srgb, var(--color-text) 68%, transparent); margin: 0 0 32px;">Run Honest Machines on your own hardware inside the plant, or in the cloud. Same agents either way.</p>
-    <div data-r="stack" class="deploy-card">
-      <px-deploy></px-deploy>
-      <div class="deploy-points">
-        <div class="deploy-point">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
-          <strong>Deploys on-prem</strong>
-          <span>Run everything inside your plant network. Video never has to leave the building.</span>
-        </div>
-        <div class="deploy-point">
-          <span class="flow-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></svg></span>
-          <strong>Proprietary VLM</strong>
-          <span>Our proprietary vision-language model, built for edge inference. It sees, reasons and acts right next to the camera.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="roi" style="position: relative; z-index: 1; max-width: 1220px; margin: 0 auto; padding: 110px 32px 0;">
-    <div data-r="stack" style="display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 44px; align-items: center; padding: 46px 44px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 45%, var(--color-bg))); box-shadow: var(--shadow-sm);">
-      <div>
-        <div class="eyebrow" style="margin-bottom: 18px;">ROI calculator</div>
-        <h2 style="font-weight: 300; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 16px; max-width: 22ch;">What is it costing you to not know yet?</h2>
-        <p style="font-size: 15.5px; line-height: 1.62; max-width: 46ch; color: color-mix(in srgb, var(--color-text) 68%, transparent); margin: 0 0 28px;">Plug in your own defect rates, stoppages and labor numbers, and see the annual value of catching failures as they happen. It takes about a minute.</p>
-        <a href="roi-calculator.html" class="btn btn-ink" style="display: inline-flex; white-space: nowrap; padding: 11px 20px; font-size: 14.5px; ">Estimate your ROI</a>
-      </div>
-      <div style="display: grid; gap: 2px;">
-        <sc-for list="{{ roiPreview }}" as="r" hint-placeholder-count="3">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 16px 4px; border-top: 1px solid var(--color-divider);">
-            <span style="font-size: 13.5px; color: color-mix(in srgb, var(--color-text) 68%, transparent);">{{ r.label }}</span>
-            <span style="font-family: var(--font-heading); font-size: 19px; letter-spacing: -0.01em; font-weight: 500; color: var(--color-text); white-space: nowrap;">{{ r.value }}</span>
-          </div>
-        </sc-for>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <section id="contact" class="dark-band" style="position: relative; z-index: 1; margin: 110px 0 0; padding: 104px 32px; background: radial-gradient(760px 300px at 50% 118%, rgba(240,196,138,0.55), transparent 70%), radial-gradient(1200px 520px at 50% 130%, rgba(226,168,98,0.22), transparent 72%), var(--color-bg); border-top: 1px solid var(--color-divider); text-align: left; overflow: hidden; scroll-margin-top: 80px;">
     <a id="demo" aria-hidden="true" tabindex="-1" style="position: absolute; top: -80px;"></a>
-    <img class="hm-cta-mark" src="assets/honest-machines-dimensional-white.svg" alt="" aria-hidden="true" loading="lazy">
     <div style="position: relative; max-width: 1156px; margin: 0 auto;">
       <div data-r="stack" style="display: grid; grid-template-columns: 1.02fr 0.98fr; gap: 56px; align-items: start;">
 
         <div>
-          <h2 style="font-weight: 300; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 14px;">Put an <span style="color: var(--glow);">agent</span> on every camera.</h2>
-          <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 26px; max-width: 42ch;">Tell us the line, the part, and the problem. We reply within two business days with a concrete next step.</p>
-          <a href="roi-calculator.html" class="btn btn-secondary" style="white-space: nowrap; padding: 12px 22px; font-size: 14.5px;">Estimate your ROI</a>
+          <h2 style="font-weight: 300; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 14px;">Find the opportunity<br><span style="color: var(--glow);">in your factory.</span></h2>
+          <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 26px; max-width: 42ch;">Start with a free site assessment to identify where Vision AI could improve safety and productivity.</p>
         </div>
 
         <div style="padding: 32px 30px 34px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 40%, var(--color-bg))); box-shadow: var(--shadow-sm);">
           <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
             <div>
-              <div class="eyebrow" style="margin-bottom: 20px;">Request a private demo</div>
+              <div class="eyebrow" style="margin-bottom: 20px;">Get a free site assessment</div>
               <div data-r="two" style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
                 <div class="field">
                   <label for="c-name">Name <span style="color: #ff8a70;">*</span></label>
@@ -346,8 +358,8 @@
                 <input id="c-company" class="input" type="text" value="{{ company }}" onChange="{{ setCompany }}" placeholder="Piedmont Precision" style="{{ companyStyle }}">
               </div>
               <div class="field" style="margin-bottom: 16px;">
-                <label for="c-msg">What industry or application should we focus on?</label>
-                <textarea id="c-msg" class="input" value="{{ message }}" onChange="{{ setMessage }}" placeholder="Electronics assembly, automotive inspection, packaging line, or another factory workflow."></textarea>
+                <label for="c-msg">What would you like to improve?</label>
+                <textarea id="c-msg" class="input" value="{{ message }}" onChange="{{ setMessage }}" placeholder="For example: less downtime or safer operations."></textarea>
               </div>
               <sc-if value="{{ showError }}" hint-placeholder-val="{{ false }}">
                 <div style="font-size: 13px; color: #ff8a70; margin-bottom: 16px;">{{ errorText }}</div>
@@ -388,13 +400,8 @@
         <div class="lockup" style="color: var(--color-text); margin-bottom: 12px;"><span class="lockup-name" style="font-size: 17px;">Honest Machines Inc.</span></div>
         <div>3540 Toringdon Way, Suite 200<br>Charlotte, NC 28277 · USA</div>
       </div>
-      <div>
-        <div style="font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px;">Contact</div>
-        <a href="mailto:info@honestmachines.ai">info@honestmachines.ai</a>
-      </div>
       <div style="align-self: flex-end;">© 2026 Honest Machines Inc. All rights reserved.</div>
     </div>
-    <p style="max-width: 1220px; margin: 0 auto; padding: 0 32px 36px; font-size: 12px; line-height: 1.5; color: color-mix(in srgb, var(--color-text) 48%, transparent);">* Deployment time applies to prompt-based agents. Results vary by use case.</p>
   </footer>
 </div>
 
@@ -403,10 +410,36 @@
 class Component extends DCLogic {
   state = { menu: false, x1: false, name: "", company: "", email: "", message: "", touched: false, sent: false, sending: false, failed: false };
 
+  // Each video starts from the beginning once enough of it is on screen: the hero then loops,
+  // How it works plays once. Visitors who prefer reduced motion see the hero's still image and
+  // can play How it works themselves.
+  startVideos() {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const steps = Array.from({ length: 21 }, (_, i) => i / 20);
+    // share: how much of the video must show, or how much of the screen it must fill when the
+    // screen is shorter than the video (a phone held sideways).
+    const playWhenSeen = (id, share, rootMargin) => {
+      const v = document.getElementById(id);
+      if (!v) return;
+      new IntersectionObserver((seen, me) => {
+        const shown = seen[seen.length - 1].intersectionRect.height;
+        if (!shown || shown < share * Math.min(v.offsetHeight, window.innerHeight)) return;
+        me.disconnect();
+        v.muted = true;
+        v.load(); // without this Safari may never fetch the video and stays on the still image
+        v.play().catch(() => {});
+      }, { threshold: steps, rootMargin }).observe(v);
+    };
+    // The hero waits until half of it is above the bottom quarter of the screen, so it
+    // doesn't start while the visitor is still reading the headline.
+    playWhenSeen("hero-video", 0.5, "0px 0px -25% 0px");
+    playWhenSeen("how-it-works-video", 0.8, "0px");
+  }
   // The page renders after load, so the browser can't find the #section in a link from another
   // page. Jump there once rendered, and hold position while late content settles, until the
   // visitor interacts. /#x1 (old Inspection Kit links) also opens the X1 details.
   componentDidMount() {
+    this.startVideos();
     const id = window.location.hash.slice(1);
     if (!id) return;
     if (id === "x1") this.setState({ x1: true });
@@ -434,7 +467,7 @@ class Component extends DCLogic {
     const s = this.state;
     const body = new URLSearchParams({
       "form-name": "contact", name: s.name || "", email: s.email || "",
-      company: s.company || "", intent: "Demo request", message: s.message || ""
+      company: s.company || "", intent: "Free site assessment request", message: s.message || ""
     }).toString();
     this.setState({ sending: true, failed: false });
     fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
@@ -469,7 +502,7 @@ class Component extends DCLogic {
       burgerBot: this.menuBar(this.state.menu ? -45 : 0, this.state.menu ? -7 : 0),
       panelStyle: ["display:flex", "align-items:center", "gap:22px", "z-index:39"].join(";"),
       roiPreview: [
-        { label: "Typical annual value — Vision AI", value: "$363K/yr" },
+        { label: "Typical annual ROI", value: "$311K/yr" },
         { label: "Where it runs", value: "On-prem or cloud" },
         { label: "Time to plug in your numbers", value: "< 1 min" }
       ],
@@ -485,7 +518,7 @@ class Component extends DCLogic {
       errorText: ready
         ? "That didn't go through. Please try again, or email info@honestmachines.ai."
         : "Please add " + missing.join(", ") + ".",
-      submitLabel: s.sending ? "Sending…" : "Request private demo",
+      submitLabel: s.sending ? "Sending…" : "Get a free site assessment",
       hint: ready ? "We reply within two business days." : "Fields marked * are required.",
       thanksTitle: s.name ? "Thanks, " + s.name.split(" ")[0] + "." : "Thanks \u2014 we've got it.",
       submit: () => { if (s.sending) return; this.setState({ touched: true, failed: false }); if (ready) this.postForm(); },

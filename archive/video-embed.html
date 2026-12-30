@@ -1,0 +1,23 @@
+<!-- Put the six video and poster files in /videos/ on the site, or change the paths below. -->
+
+<!-- 1. Hero: plays by itself, silent, loops without a visible join -->
+<video autoplay muted loop playsinline width="1920" height="1080" poster="/videos/hero-poster.jpg" style="width:100%;height:auto;display:block"
+  aria-label="A factory in 3D. AI on the existing cameras spots a stopped line, a bottleneck, low stock and a worker too close to a forklift, and each one is resolved.">
+  <source src="/videos/hero.webm" type="video/webm">
+  <source src="/videos/hero.mp4" type="video/mp4">
+</video>
+
+<!-- 2. How it works: loads and plays once, when the visitor scrolls to it -->
+<video id="how-it-works-video" muted playsinline controls preload="none" width="1920" height="1080" poster="/videos/how-it-works-poster.jpg" style="width:100%;height:auto;display:block"
+  aria-label="Four steps: connect your existing cameras, turn a sketch into a digital twin (optional), describe what you want, watch your AI agent in action.">
+  <source src="/videos/how-it-works.webm" type="video/webm">
+  <source src="/videos/how-it-works.mp4" type="video/mp4">
+</video>
+<script>
+  (function () {
+    var v = document.getElementById('how-it-works-video')
+    new IntersectionObserver(function (seen, me) {
+      if (seen[0].isIntersecting) { me.disconnect(); v.play().catch(function () {}) }
+    }, { threshold: 0.5 }).observe(v)
+  })()
+</script>

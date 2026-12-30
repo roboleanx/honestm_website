@@ -1,8 +1,9 @@
 /* Honest Machines pixel scenes \u2014 the animated "screens" on the home page.
-   Two custom elements, each in its own shadow root so the page's template
+   Custom elements, each in its own shadow root so the page's template
    re-renders never touch them:
      <px-deploy>    On-prem / Cloud switch with a deployment diagram
      <px-verticals> Quality / Safety / Operations tabs, each with an agent demo per industry
+     <px-scene>     A single scene, chosen by its "scene" and "opts" attributes
    Every scene is drawn on a 160x90 canvas and scaled up with
    image-rendering: pixelated. Labels inside the scene use a 3x5 pixel font;
    captions around it are plain HTML. */
@@ -611,6 +612,27 @@
     }
   }
 
+  /* <px-scene scene="ppe" opts='{"cam":"CAM-05"}'>: one scene on its own, no controls. */
+  class PxScene extends HTMLElement {
+    connectedCallback() {
+      if (this.shadowRoot || !SCENES[this.getAttribute("scene")]) return;
+      var root = this.attachShadow({ mode: "open" });
+      root.innerHTML = "<style>:host{display:block}canvas{display:block;width:100%;aspect-ratio:16/9;image-rendering:pixelated}</style><canvas width='160' height='90' aria-hidden='true'></canvas>";
+      var opts = {};
+      try { opts = JSON.parse(this.getAttribute("opts") || "{}"); } catch (e) {}
+      /* data-step on the element (1 watching, 2 seen, 3 acted, 4 done) lets the page light up a workflow in time with the scene. */
+      var host = this, from = null, was = false;
+      new Player(root.querySelector("canvas"), function (st, t) {
+        if (st.alert && !was) from = t;
+        was = !!st.alert;
+        var age = from == null ? -1 : t - from;
+        var step = reduce ? 4 : age < 0 || age > 4.8 ? 1 : age < 1 ? 2 : age < 2 ? 3 : 4;
+        if (host.getAttribute("data-step") !== String(step)) host.setAttribute("data-step", step);
+      }).set(this.getAttribute("scene"), opts);
+    }
+  }
+
+  if (!customElements.get("px-scene")) customElements.define("px-scene", PxScene);
   if (!customElements.get("px-verticals")) customElements.define("px-verticals", PxVerticals);
   if (!customElements.get("px-deploy")) customElements.define("px-deploy", PxDeploy);
 })();
