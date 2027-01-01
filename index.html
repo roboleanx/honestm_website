@@ -146,8 +146,12 @@
 .hero-lead em { font-style:normal; color:var(--color-accent-800); }
 .hero-row .hero-promise { white-space:nowrap; font-size:26px; }
 .hero-promise i { font-style:normal; font-weight:400; opacity:.45; margin:0 16px; }
-/* Too narrow for one line: stack the phrases and drop the dividers. */
-@media(max-width:760px) { .hero-promise span { display:block; } .hero-promise i { display:none; } }
+/* Too narrow for one line: three columns, each phrase wrapping, with the dividers drawn as lines. */
+@media(max-width:760px) {
+  .hero-row .hero-promise { display:flex; justify-content:center; white-space:normal; font-size:18px; line-height:1.3; }
+  .hero-promise span { width:min-content; }
+  .hero-promise i { flex:none; width:1px; margin:0 16px; font-size:0; background:currentColor; }
+}
 .new-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
 .new-actions .btn { padding:12px 22px; }
 
@@ -165,9 +169,11 @@
 .cost > div { padding:28px 32px 32px; border-radius:16px; background:#171614; }
 .cost h3 { margin:0 0 20px; font-size:17px; font-weight:500; color:color-mix(in srgb,var(--color-text) 70%,transparent); }
 .new-section .cost p { margin:0; }
+/* The unit sits beside its number in the same colour, smaller, on one line. */
+.cost strong b { margin-left:.15em; font-size:.5em; font-weight:500; letter-spacing:-.01em; }
 .cost-link { display:grid; grid-template-columns:1fr 1px 1fr; gap:36px; }
 .cost-link i { background:linear-gradient(transparent,color-mix(in srgb,var(--glow) 55%,transparent),transparent); }
-.cost strong { display:block; font-size:clamp(36px,4.4vw,56px); font-weight:400; line-height:1.1; letter-spacing:-.03em; color:var(--color-accent-800); }
+.cost strong { display:block; white-space:nowrap; font-size:clamp(36px,3.7vw,47px); font-weight:400; line-height:1.1; letter-spacing:-.03em; color:var(--color-accent-800); }
 .cost span { display:block; max-width:26ch; margin-top:10px; font-size:17px; line-height:1.45; color:color-mix(in srgb,var(--color-text) 80%,transparent); }
 .cost small { display:block; max-width:32ch; margin-top:10px; font-size:14px; line-height:1.45; color:color-mix(in srgb,var(--color-text) 60%,transparent); }
 .cost-foot { display:flex; align-items:center; flex-wrap:wrap; gap:14px 28px; margin-top:40px; }
@@ -196,7 +202,7 @@
 #contact { margin-top:0 !important; padding-top:96px !important; padding-bottom:96px !important; }
 a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-offset:5px; }
 @media(prefers-reduced-motion:reduce) { .faq-list summary::before, .faq-list summary::after { transition:none; } }
-@media(max-width:900px) { .cost { grid-template-columns:1fr; } }
+@media(max-width:1000px) { .cost { grid-template-columns:1fr; } }
 @media(max-width:700px) {
   .cost > div { padding:22px 20px 26px; }
   .cost-link { grid-template-columns:1fr; gap:22px; }
@@ -268,7 +274,7 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
     <!-- Both videos are started in componentDidMount. autoplay is left off here because the page re-renders this markup, which could load the file twice.
          muted, loop and controls need ="true": the page runtime ignores them when written bare. -->
     <video id="hero-video" class="site-video" muted="true" loop="true" playsinline preload="none" width="1920" height="1080" poster="videos/hero-poster.jpg"
-      aria-label="A factory in 3D. AI on the existing cameras spots a stopped line, a bottleneck, low stock and a worker too close to a forklift, and each one is resolved.">
+      aria-label="A factory in 3D. A bottleneck agent spots rolls backing up, notifies the supervisor, and flow is restored. A safety agent spots close calls between people and a forklift, finds a repeat pattern, and recommends that the safety team move the walkway.">
       <source src="videos/hero.webm" type="video/webm">
       <source src="videos/hero.mp4" type="video/mp4">
     </video>
@@ -289,26 +295,26 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
       <div>
         <h3>Productivity</h3>
         <div class="cost-link">
-          <p><strong>27 hours</strong><span>lost to unplanned downtime each month at an average large plant</span></p>
+          <p><strong>27 hours<b>/month</b></strong><span>lost to unplanned downtime at an average plant</span></p>
           <i aria-hidden="true"></i>
-          <p><strong>$21M</strong><span>a month is what that downtime costs the plant</span></p>
+          <p><strong>$3.4M<b>/month</b></strong><span>average cost of that downtime</span></p>
         </div>
       </div>
       <div>
         <h3>Safety</h3>
-        <p><strong>$48K</strong><span>average cost of one work injury needing medical care</span><small>$7.47B a year spent on serious injuries in US manufacturing</small></p>
+        <p><strong>$48K<b>/injury</b></strong><span>average cost when a worker needs medical care</span><small>$7.47B a year spent on serious injuries in US manufacturing</small></p>
       </div>
     </div>
-    <div class="cost-foot"><a href="#contact" class="btn btn-secondary">Find out what it costs you</a><small>Sources: Siemens, National Safety Council, Liberty Mutual</small></div>
+    <div class="cost-foot"><a href="#contact" class="btn btn-secondary">Find out what it costs you</a><small>Sources: Siemens, ABB, National Safety Council, Liberty Mutual</small></div>
   </section>
 
   <section id="why" class="new-section band">
-    <div class="sec-head"><div class="eyebrow">Why Honest Machines</div><h2>Your cameras. Your words.<br>Your data.</h2></div>
+    <div class="sec-head"><div class="eyebrow">Why Honest Machines</div><h2>More than another alert.</h2></div>
     <ul class="why">
-      <li><h3>Use your cameras</h3><p>Build on the cameras already on your floor.</p></li>
-      <li><h3>Just describe it</h3><p>Tell the agent what to watch for. No custom model to train.</p></li>
-      <li><h3>Insights in 2 days</h3><p>From connected camera to first findings.</p></li>
-      <li><h3>Runs where it fits</h3><p>Cloud or on-prem. You choose.</p></li>
+      <li><h3>Acts, not just alerts</h3><p>Opens the ticket. Recommends the fix.</p></li>
+      <li><h3>One platform, many uses</h3><p>Go from productivity to safety without a new project.</p></li>
+      <li><h3>Lower cost at scale</h3><p>Always-on vision AI at a fraction of frontier model costs.</p></li>
+      <li><h3>Runs where you need it</h3><p>Cloud, on-prem or fully offline.</p></li>
     </ul>
   </section>
 
@@ -316,6 +322,7 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
     <div><div class="eyebrow">Practical answers</div><h2>Before we get started.</h2><p>Have a different question?<br><a href="#contact" class="new-text-link">Talk to our team ↗</a></p></div>
     <div class="faq-list">
       <details><summary>Can we use our existing cameras?</summary><p>In most cases, yes. We check them during your free site assessment.</p></details>
+      <details><summary>Do we need to train a model?</summary><p>No. Describe what to watch for in plain words. There’s no custom model to train.</p></details>
       <details><summary>Will it work with our existing systems?</summary><p>Yes. Vision Agents can send what they see to your MES, ERP and team alerts.</p></details>
       <details><summary>Will setup disrupt production?</summary><p>Very little. We work around your production lines and mount any cameras needed without stopping production.</p></details>
       <details><summary>Do operators stay in control?</summary><p>Yes. Operators always stay in control. We can set up the system so a person reviews every AI decision.</p></details>
