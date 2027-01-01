@@ -1,3 +1,9 @@
+# Old domain → new domain. Must stay first. Only matches roboleanx.com.
+https://roboleanx.com/*      https://honestmachines.ai/:splat  301!
+https://www.roboleanx.com/*  https://honestmachines.ai/:splat  301!
+http://roboleanx.com/*       https://honestmachines.ai/:splat  301!
+http://www.roboleanx.com/*   https://honestmachines.ai/:splat  301!
+
 # Squarespace → new site. 301 = permanent, passes SEO equity.
 
 # Home variants

@@ -273,7 +273,7 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
     </div>
     <!-- Both videos are started in componentDidMount. autoplay is left off here because the page re-renders this markup, which could load the file twice.
          muted, loop and controls need ="true": the page runtime ignores them when written bare. -->
-    <video id="hero-video" class="site-video" muted="true" loop="true" playsinline preload="none" width="1920" height="1080" poster="videos/hero-poster.jpg"
+    <video id="hero-video" class="site-video" muted="true" loop="true" playsinline controls="true" preload="none" width="1920" height="1080" poster="videos/hero-poster.jpg"
       aria-label="A factory in 3D. A bottleneck agent spots rolls backing up, notifies the supervisor, and flow is restored. A safety agent spots close calls between people and a forklift, finds a repeat pattern, and recommends that the safety team move the walkway.">
       <source src="videos/hero.webm" type="video/webm">
       <source src="videos/hero.mp4" type="video/mp4">
@@ -324,10 +324,9 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
       <details><summary>Can we use our existing cameras?</summary><p>In most cases, yes. We check them during your free site assessment.</p></details>
       <details><summary>Do we need to train a model?</summary><p>No. Describe what to watch for in plain words. There’s no custom model to train.</p></details>
       <details><summary>Will it work with our existing systems?</summary><p>Yes. Vision Agents can send what they see to your MES, ERP and team alerts.</p></details>
-      <details><summary>Will setup disrupt production?</summary><p>Very little. We work around your production lines and mount any cameras needed without stopping production.</p></details>
       <details><summary>Do operators stay in control?</summary><p>Yes. Operators always stay in control. We can set up the system so a person reviews every AI decision.</p></details>
       <details><summary>Do you identify individual people?</summary><p>No. We don’t use facial recognition. Our agents look for events, not identities.</p></details>
-      <details><summary>Where should we start?</summary><p>Start with a scoped pilot. We offer a free site assessment to help scope your first impactful use case.</p></details>
+      <details><summary>How do you handle data privacy?</summary><p>We work to your company’s privacy policy. You decide where the data stays.</p></details>
     </div>
   </section>
   <section id="about" class="new-section band duo">
@@ -343,7 +342,7 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
 
         <div>
           <h2 style="font-weight: 300; font-size: clamp(32px, 3.6vw, 50px); line-height: 1.08; letter-spacing: -0.02em; margin: 0 0 14px;">Find the opportunity<br><span style="color: var(--glow);">in your factory.</span></h2>
-          <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 26px; max-width: 42ch;">Start with a free site assessment to identify where Vision AI could improve safety and productivity.</p>
+          <p style="font-size: 18px; line-height: 1.55; color: color-mix(in srgb, var(--color-text) 76%, transparent); margin: 0 0 26px; max-width: 42ch;">Start with a free site assessment, then a scoped pilot on your first use case.</p>
         </div>
 
         <div style="padding: 32px 30px 34px; border-radius: var(--radius-lg); background: linear-gradient(165deg, var(--color-surface), color-mix(in srgb, var(--color-surface) 40%, var(--color-bg))); box-shadow: var(--shadow-sm);">
@@ -383,8 +382,7 @@ a:focus-visible,summary:focus-visible { outline:2px solid var(--glow); outline-o
                 <span style="width: 9px; height: 9px; border-radius: 50%; background: var(--color-accent-500); animation: pulseRing 2.4s ease-out infinite;"></span>
                 <span style="font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--color-accent-300);">Request received</span>
               </div>
-              <h3 style="font-size: 28px; letter-spacing: -0.022em; margin: 0 0 12px;">{{ thanksTitle }}</h3>
-              <p style="font-size: 15.5px; line-height: 1.6; color: color-mix(in srgb, var(--color-text) 68%, transparent); max-width: 42ch; margin: 0 0 22px;">We'll come back within two business days with a concrete next step. If it's urgent, mail us directly at info@honestmachines.ai.</p>
+              <h3 style="font-size: 28px; letter-spacing: -0.022em; margin: 0 0 22px;">{{ thanksTitle }}</h3>
               <button type="button" onClick="{{ reset }}" class="btn btn-secondary" style="white-space: nowrap; padding: 10px 18px; font-size: 14px;">Send another</button>
             </div>
           </sc-if>
